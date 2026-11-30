@@ -1,0 +1,600 @@
+{
+ "cargomaster.com.au": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'ila Quezon City Singapore Thailand Non Thaburi Bangkok Timor-Leste (East Timor) Dili City Vietnam Hanoi Ho Chi Minh City West Asia Armenia Azerbaijan Bahrain Egypt Georgia Iran Israel Jor'",
+    "url": "https://www.cargomaster.com.au/services/import/asia/vietnam/ https://www.forwardingcompanies.com/company/cargomaster-",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'ila Quezon City Singapore Thailand Non Thaburi Bangkok Timor-Leste (East Timor) Dili City Vietnam Hanoi Ho Chi Minh City West Asia Armenia Azerbaijan "
+ },
+ "thinkprime.co.uk": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Air Freight to Vietnam from the UK | ThinkPrime Services About Us Client Portal Insights Contact Get a Quote +44'",
+    "url": "https://thinkprime.co.uk/air-freight/uk-to-vietnam/ https://www.forwardingcompanies.com/company/principle-logistics-ltd",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Air Freight to Vietnam from the UK | ThinkPrime Services About Us Client Portal Insights Contact Get a Quote +44'"
+ },
+ "trans-global.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sailings to Haiphong - TransGlobal Home Our Services Oceanfreight LCL Sailing Schedule Container Specification'",
+    "url": "https://www.trans-global.com/destination/haiphong/ https://www.forwardingcompanies.com/company/trans-global-freight-management-ltd",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Sailings to Haiphong - TransGlobal Home Our Services Oceanfreight LCL Sailing Schedule Container Specification'"
+ },
+ "yes2ship.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'UK-Vietnam Freight Forwarding | Yes2Ship MENU Home Quote Services Air Freight Sea Freight Road Freig'",
+    "url": "https://yes2ship.com/shipping-to-from-vietnam-airfreight-seafreight/ https://www.forwardingcompanies.com/company/yes-2-ship-ltd",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'UK-Vietnam Freight Forwarding | Yes2Ship MENU Home Quote Services Air Freight Sea Freight Road Freig'"
+ },
+ "air-cargo-global.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Air Freight Vietnam to UAE | Cargo Rates & Transit Time Dubai South HQ Building, Office 213 +971 4 548 3220 R'",
+    "url": "https://air-cargo-global.com/route/vietnam-uae/ https://www.freightnet.com/profile/266370.htm",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Air Freight Vietnam to UAE | Cargo Rates & Transit Time Dubai South HQ Building, Office 213 +971 4 548 3220 R'"
+ },
+ "chinafreight.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Freight Forwarders From Vietnam To The USA | Shipping From Vietnam To The USA Contact Us Login Search for: Search Menu Me'",
+    "url": "https://chinafreight.com/vietnam-usa.html https://www.freightnet.com/profile/159412.htm",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Freight Forwarders From Vietnam To The USA | Shipping From Vietnam To The USA Contact Us Login Search for: Search Menu Me'"
+ },
+ "m2rmaritime.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Transitaire transport maritime vers le Vietnam M2R Vous utilisez un navigateur trop ancien . Merci de mettre à jour votre navigateur pou'",
+    "url": "https://m2rmaritime.com/demenagement-internationnal-2/transitaire-vietnam/ https://www.europages.co.uk/companies/freight%20forwarding.html",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Transitaire transport maritime vers le Vietnam M2R Vous utilisez un navigateur trop ancien . Merci de mettre à jour votre navigateur pou'"
+ },
+ "chinafreightworld.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'China Golden Week Air Freight to Vietnam: Managing Holiday - chinafreightworld info@chinafreightworld.com +86 18948300608 Home Abo'",
+    "url": "https://chinafreightworld.com/china-golden-week-air-freight-to-vietnam-managing-holiday/ https://cargolinked.com/directory/chinashippinghub-77b2137d",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'China Golden Week Air Freight to Vietnam: Managing Holiday - chinafreightworld info@chinafreightworld.com +86 18948300608 Home Abo'"
+ },
+ "ddnzglobal.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Shipping from China to Vietnam | DDNZ Home / Sea freight / Vietnam Vietnam · HO CHI MINH CITY · CAT LAI Shipping from Ch'",
+    "url": "https://www.ddnzglobal.com/shipping-from-china-to-vietnam/ https://cargolinked.com/directory/ddnz-guangzhou-supply-chain-68f6eaba",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Shipping from China to Vietnam | DDNZ Home / Sea freight / Vietnam Vietnam · HO CHI MINH CITY · CAT LAI Shipping from Ch'"
+ },
+ "gowinlogistics.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: '﻿ Shipping from China to Vietnam, Freight from China to Vietnam Service Provider  +86-21-36718808  shanghai@gowinlogisti'",
+    "url": "https://www.gowinlogistics.com/ship-from-china-to-vietnam.html https://cargolinked.com/directory/shanghai-gowin-int-l-logistics-co-ltd-31a1985e",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: '﻿ Shipping from China to Vietnam, Freight from China to Vietnam Service Provider  +86-21-36718808  shanghai@gowinlogisti'"
+ },
+ "internationalshippingusa.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: '>  Shipping goods to Vietnam from the USA Home How much? LCL: Shipping Boxes, Crates and Pallets FCL: Full Container L'",
+    "url": "https://internationalshippingusa.com/Shipping_to_Vietnam.aspx https://cargolinked.com/directory/amid-logistics-llc-internationalshippingusa-com-479cdd40",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: '>  Shipping goods to Vietnam from the USA Home How much? LCL: Shipping Boxes, Crates and Pallets FCL: Full Container L'"
+ },
+ "odsorient.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Auto nach Vietnam verschiffen: Routen, Zoll & Import-Regeln Aktueller Hinweis: Aufgrund der politischen Lag'",
+    "url": "https://odsorient.com/auto-vietnam-verschiffen-roro https://cargolinked.com/directory/orient-spedition-hamburg-29cf1d38",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Auto nach Vietnam verschiffen: Routen, Zoll & Import-Regeln Aktueller Hinweis: Aufgrund der politischen Lag'"
+ },
+ "awatacgroup.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Vietnam + 91 9666799611 info@awatacgroup.com Home about us About Us Certificates Services NVO'",
+    "url": "https://www.awatacgroup.com/list.php?id=VIETNAM https://cargolinked.com/directory/awatac-group-3ca22642",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Vietnam + 91 9666799611 info@awatacgroup.com Home about us About Us Certificates Services NVO'"
+ },
+ "silkroad-iraq.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Reliable Transportation & Shipping Services from Vietnam to Iraq - Silkroad Logistics Skip to content [email protected] +964 770 000 00 00 0044700'",
+    "url": "https://silkroad-iraq.com/services/transportation-from-vietnam-to-iraq/ https://cargolinked.com/directory/silkroad-logistics-3d0c235f",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Reliable Transportation & Shipping Services from Vietnam to Iraq - Silkroad Logistics Skip to content [email protected] +964 770 000 00 00 0044700'"
+ },
+ "beneluxtradelink.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Container Shipping to Vietnam | Sea Freight from the Netherlands +31 (0)85 004 6459 India , Pakistan & Bangladesh Trans'",
+    "url": "https://beneluxtradelink.com/services/sea-freight/vietnam https://cargolinked.com/directory/benelux-trade-link-8f8f7fd6",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Container Shipping to Vietnam | Sea Freight from the Netherlands +31 (0)85 004 6459 India , Pakistan & Bangladesh Trans'"
+ },
+ "braanker.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Luchtvracht naar Vietnam | Braanker - Worldwide Logistics Nederlands Nederlands English Nederlands English Home Di'",
+    "url": "https://www.braanker.com/luchtvracht-naar-vietnam https://cargolinked.com/directory/braanker-logistics-4b3f6963",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Luchtvracht naar Vietnam | Braanker - Worldwide Logistics Nederlands Nederlands English Nederlands English Home Di'"
+ },
+ "bsf.nl": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Zeevracht Vietnam - www.bsf.nl Zeevracht Vietnam Vietnam is een land Zuidoost-Azië , met als hoofdstad Hano'",
+    "url": "https://www.bsf.nl/nl/zeevracht-vietnam/ https://cargolinked.com/directory/bsf-expediteurs-2efcc1bb",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Zeevracht Vietnam - www.bsf.nl Zeevracht Vietnam Vietnam is een land Zuidoost-Azië , met als hoofdstad Hano'"
+ },
+ "transheroes.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Transport naar Vietnam | Internationaal transport | TransHeroes Cookies voor een gebruiksvriendelijke ervaring W'",
+    "url": "https://www.transheroes.com/nl/transport/vietnam/ https://cargolinked.com/directory/transheroes-smart-logistics-provider-321c5d01",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Transport naar Vietnam | Internationaal transport | TransHeroes Cookies voor een gebruiksvriendelijke ervaring W'"
+ },
+ "demaxsolution.com.my": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Project Cargo - Tanjung Perlepas To Cai Mep And Vungtau , Vietnam - DEMAX SOLUTION MANAGEMENT (M) SDN BHD Malaysia, Johor Bahru (JB)'",
+    "url": "https://www.demaxsolution.com.my/services/sid/45678/project-cargo--tanjung-perlepas-to-cai-mep-and-vungtau-vietnam/ https://cargolinked.com/directory/demax-solution-management-524f5109",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Project Cargo - Tanjung Perlepas To Cai Mep And Vungtau , Vietnam - DEMAX SOLUTION MANAGEMENT (M) SDN BHD Malaysia, Johor Bahru (JB)'"
+ },
+ "icpimnl.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'ICPI Launches New Import Consolidation Service from Vietnam to Manila - International Consolidator Philippines Inc. Skip to content Home About Servic'",
+    "url": "https://www.icpimnl.com/icpi-import-consolidation-vietnam-manila/ https://cargolinked.com/directory/international-consolidator-phils-inc-e1ebf1e2",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'ICPI Launches New Import Consolidation Service from Vietnam to Manila - International Consolidator Philippines Inc. Skip to content Home About Servic'"
+ },
+ "airlift-logistics.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Shipping from Dubai to Vietnam: Air & Sea | Airlift Skip to content Home About Us Services Logistics services from Dubai'",
+    "url": "https://airlift-logistics.com/shipping-from-dubai-to-vietnam/ https://cargolinked.com/directory/airlift-logistics-llc-13a10096",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Shipping from Dubai to Vietnam: Air & Sea | Airlift Skip to content Home About Us Services Logistics services from Dubai'"
+ },
+ "pamcargo.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea-Air Plan From Vietnam – Haiphong Port And Ho Chi Minh | News and Insights | PAM Cargo Services Request a Quote'",
+    "url": "https://www.pamcargo.com/resources/news-and-insights/sea-air-plan-from-vietnam--haiphong-port-and-ho-chi-minh https://cargolinked.com/directory/pam-cargo-d7439991",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Sea-Air Plan From Vietnam – Haiphong Port And Ho Chi Minh | News and Insights | PAM Cargo Services Request a Quote'"
+ },
+ "mediuslogistics.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Vietnam’dan ithalat ve Vietnam’a ihracat | Medius İçeriğe geç Hakkımızda Hizmetler Sektörler Ülke'",
+    "url": "https://mediuslogistics.com/tr/countries/vietnam https://cargolinked.com/directory/medius-international-logistics-0c70897c",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Vietnam’dan ithalat ve Vietnam’a ihracat | Medius İçeriğe geç Hakkımızda Hizmetler Sektörler Ülke'"
+ },
+ "kold.gold": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Importar de Vietnam a México por Manzanillo | Kold Gold Saltar al contenido principal KOLD GOLD KOLD GOLD Ini'",
+    "url": "https://kold.gold/rutas/vietnam-manzanillo-lazaro-cardenas https://cargolinked.com/directory/kold-gold-41f89b68",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Importar de Vietnam a México por Manzanillo | Kold Gold Saltar al contenido principal KOLD GOLD KOLD GOLD Ini'"
+ },
+ "meilsgo.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea Freight from Vietnam to Egypt | FCL and LCL | MEILS Services Our Services Explore our wide range of logistics'",
+    "url": "https://meilsgo.com/sea-freight-vietnam-to-egypt.html https://cargolinked.com/directory/international-logistics-solutions-ils-dd86349d",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Sea Freight from Vietnam to Egypt | FCL and LCL | MEILS Services Our Services Explore our wide range of logistics'"
+ },
+ "tslnz.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'w Zealand Canada USA Contact us New Zealand Australia Canada Japan Thailand USA Indonesia Vietnam Philippines Life Insurance Action Another action Something else here Nav header Separated'",
+    "url": "http://tslnz.com/tsl-vietnam.php https://www.yellowpages.ca/search/si/1/logistics/Richmond BC",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'w Zealand Canada USA Contact us New Zealand Australia Canada Japan Thailand USA Indonesia Vietnam Philippines Life Insurance Action Another action Som"
+ }
+}
