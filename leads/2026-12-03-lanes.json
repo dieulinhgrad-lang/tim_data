@@ -1,0 +1,1198 @@
+{
+ "tcwcomex.com.br": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Abrangência global: 52 agentes internacionais; Ásia: China, Japão, Índia, ... Vietnã; frete internacional e despacho aduaneiro'",
+    "url": "https://tcwcomex.com.br/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Abrangência global: 52 agentes internacionais; Ásia: China, Japão, Índia, ... Vietnã; frete internacional e despacho aduaneiro'"
+ },
+ "ips-group.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Shipping from Vietnam to Ireland: groupage consolidated through Singapore onto weekly direct Singapore-Dublin container; FCL, sea-rail, air'",
+    "url": "https://ips-group.com/blog/shipping-from-vietnam-to-ireland/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Shipping from Vietnam to Ireland: groupage consolidated through Singapore onto weekly direct Singapore-Dublin container; FCL, sea-rail, air'"
+ },
+ "emeraldfreight.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Shipping From Vietnam to Ireland: FCL and LCL sea freight, air freight, customs clearance - over four decades'",
+    "url": "https://emeraldfreight.com/importing-from-vietnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Shipping From Vietnam to Ireland: FCL and LCL sea freight, air freight, customs clearance - over four decades'"
+ },
+ "aerlybirdtransglobal.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Overseas agency network Asia Pacific incl. Vietnam; deep sea freight door to door (IFFA member)'",
+    "url": "https://www.aerlybirdtransglobal.com/overseas-global-network/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Overseas agency network Asia Pacific incl. Vietnam; deep sea freight door to door (IFFA member)'"
+ },
+ "tucargaexpresscolombia.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Envío de Vietnam a Colombia: importación aérea y marítima LCL/FCL desde Ho Chi Minh City, Hai Phong y Hanói; desaduanamiento en Colombia'",
+    "url": "https://tucargaexpresscolombia.com/servicios/vietnam",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Envío de Vietnam a Colombia: importación aérea y marítima LCL/FCL desde Ho Chi Minh City, Hai Phong y Hanói; desaduanamiento en Colombia'"
+ },
+ "trading-solutions.ch": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Head office Swiss Trading Company (Basel, 2009); subsidiary STS Vietnam Co. Ltd. - international freight forwarding, air/ocean, warehousing'",
+    "url": "https://www.vietnamworks.com/nha-tuyen-dung/cong-ty-tnhh-sts-vietnam-c396764",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Head office Swiss Trading Company (Basel, 2009); subsidiary STS Vietnam Co. Ltd. - international freight forwarding, air/ocean, warehousing'"
+ },
+ "saiflogistics.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Main lanes: Port Klang, Ho Chi Minh, Kaohsiung, Busan -> Dammam/Jeddah 18-28 days; sourcing incl. Vietnam; Saudi customs clearance'",
+    "url": "https://saiflogistics.com/services.php",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Main lanes: Port Klang, Ho Chi Minh, Kaohsiung, Busan -> Dammam/Jeddah 18-28 days; sourcing incl. Vietnam; Saudi customs clearance'"
+ },
+ "gesksa.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Global freight forwarding FCL/LCL; direct presence list incl. Vietnam - Ho Chi Minh'",
+    "url": "https://www.gesksa.com/en-sa/services/global-freight",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Global freight forwarding FCL/LCL; direct presence list incl. Vietnam - Ho Chi Minh'"
+ },
+ "tranzgate.lk": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Multi-country consolidation Far East incl. Vietnam; sea/air freight, DDU/DDP; WCA, Neptune, PPL member'",
+    "url": "https://tranzgate.lk/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Multi-country consolidation Far East incl. Vietnam; sea/air freight, DDU/DDP; WCA, Neptune, PPL member'"
+ },
+ "utamegypt.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Global partner network Asia: China, India, Japan, South Korea, Malaysia, Pakistan, Vietnam; sea freight & customs clearance Alexandria/Port Said/Sokhna'",
+    "url": "https://www.utamegypt.com/network",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Global partner network Asia: China, India, Japan, South Korea, Malaysia, Pakistan, Vietnam; sea freight & customs clearance Alexandria/Port Said/Sokhna'"
+ },
+ "infobeta.eu": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea freight FCL/LCL received at Klaipėda and Riga; e.g. from Vietnam 35-45 days; onward truck/rail delivery'",
+    "url": "https://infobeta.eu/sea-freight.html",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Sea freight FCL/LCL received at Klaipėda and Riga; e.g. from Vietnam 35-45 days; onward truck/rail delivery'"
+ },
+ "nurminen.lt": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Multimodal cargo deliveries; service from Southeast Asia (China, South Korea, Taiwan, Indonesia, Thailand, Vietnam, Japan...)'",
+    "url": "https://linkedin.com/company/nurminen-maritime-uab",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Multimodal cargo deliveries; service from Southeast Asia (China, South Korea, Taiwan, Indonesia, Thailand, Vietnam, Japan...)'"
+ },
+ "skylinegroup.kz": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Доставка груза из Вьетнама: авиа в Алматы, контейнерные перевозки в Казахстан от 3 недель'",
+    "url": "https://skylinegroup.kz/dostavka-gruza-iz-vetnama/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Доставка груза из Вьетнама: авиа в Алматы, контейнерные перевозки в Казахстан от 3 недель'"
+ },
+ "hbcompany.kz": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Контейнерные грузоперевозки из Вьетнама в Казахстан и страны СНГ, мультимодальная перевозка'",
+    "url": "https://hbcompany.kz/en/konteiner_iz_vietnama",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Контейнерные грузоперевозки из Вьетнама в Казахстан и страны СНГ, мультимодальная перевозка'"
+ },
+ "zhebelogistics.kz": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Вьетнам (Хошимин, Ханой/Хайфон, Дананг) - Казахстан: море до Китая + ж/д через Хоргос; также экспорт Казахстан -> Вьетнам'",
+    "url": "https://zhebelogistics.kz/dostavka-iz-vjetnama",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Вьетнам (Хошимин, Ханой/Хайфон, Дананг) - Казахстан: море до Китая + ж/д через Хоргос; также экспорт Казахстан -> Вьетнам'"
+ },
+ "shenberlink.kz": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Доставка грузов из Вьетнама в Казахстан под ключ: авиа, контейнер, мультимодальная через Китай; таможенное оформление'",
+    "url": "https://shenberlink.kz/dostavka-iz-vietnama",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Доставка грузов из Вьетнама в Казахстан под ключ: авиа, контейнер, мультимодальная через Китай; таможенное оформление'"
+ },
+ "fialan.ua": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Доставка грузов из Вьетнама в Украину: авиа, море LCL от 1 м3, FCL 20/40, ж/д; растаможка'",
+    "url": "https://fialan.ua/ru/services/dostavka-z-vietnamu-v-ukrainu",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Доставка грузов из Вьетнама в Украину: авиа, море LCL от 1 м3, FCL 20/40, ж/д; растаможка'"
+ },
+ "pvl.com.ua": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Доставка грузов от 50 кг из Вьетнама в Украину: авиа, море, ж/д; сборные грузы и контейнеры'",
+    "url": "https://pvl.com.ua/ru/dostavka-iz-vetnama/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Доставка грузов от 50 кг из Вьетнама в Украину: авиа, море, ж/д; сборные грузы и контейнеры'"
+ },
+ "transasia.uz": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Air cargo to Uzbekistan from Ho Chi Minh City, Hanoi, Da Nang (Vietnam) and other SE Asia; customs clearance turnkey; 13 offices in 8 countries'",
+    "url": "https://transasia.uz/dostavka-gruzov-iz-stran-azii",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Air cargo to Uzbekistan from Ho Chi Minh City, Hanoi, Da Nang (Vietnam) and other SE Asia; customs clearance turnkey; 13 offices in 8 countries'"
+ },
+ "hsl.uz": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Forwarder (road/rail/air/sea/multimodal); directions include China, UAE, India, Vietnam, Malaysia, Singapore; to and from Uzbekistan'",
+    "url": "https://hsl.uz/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Forwarder (road/rail/air/sea/multimodal); directions include China, UAE, India, Vietnam, Malaysia, Singapore; to and from Uzbekistan'"
+ },
+ "mwlogistics.kz": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Rail container transport Vietnam -> Kazakhstan (Almaty, Astana, Shymkent); own container fleet; export & transit declarations'",
+    "url": "https://mwlogistics.kz/railway-delivery/vietnam-kazakhstan",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Rail container transport Vietnam -> Kazakhstan (Almaty, Astana, Shymkent); own container fleet; export & transit declarations'"
+ },
+ "sra.kz": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Dedicated page: cargo delivery from Vietnam (Hanoi, Ho Chi Minh City) to Kazakhstan, road and multimodal'",
+    "url": "https://sra.kz/geography/vietnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Dedicated page: cargo delivery from Vietnam (Hanoi, Ho Chi Minh City) to Kazakhstan, road and multimodal'"
+ },
+ "transline.kz": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Container transport to Kazakhstan from Asia incl. Vietnam (sea + rail/road, FCL/LCL, door to Almaty/Astana)'",
+    "url": "https://transline.kz/kontejnernye-perevozki",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Container transport to Kazakhstan from Asia incl. Vietnam (sea + rail/road, FCL/LCL, door to Almaty/Astana)'"
+ },
+ "interlogcon.kz": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Dedicated page: freight and LCL delivery Vietnam - Kazakhstan; 3PL with branches in Russia, Kazakhstan, China, UAE, Hong Kong'",
+    "url": "https://interlogcon.kz/vetnam-kazahstan",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Dedicated page: freight and LCL delivery Vietnam - Kazakhstan; 3PL with branches in Russia, Kazakhstan, China, UAE, Hong Kong'"
+ },
+ "lyitrans.kz": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Freight to/from Vietnam: air from Vietnam airports to Kazakhstan, sea containers, consolidation; also shipments Kazakhstan -> Vietnam'",
+    "url": "https://lyitrans.kz/vietnam",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Freight to/from Vietnam: air from Vietnam airports to Kazakhstan, sea containers, consolidation; also shipments Kazakhstan -> Vietnam'"
+ },
+ "a-f.com.ua": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Forwarder: delivery of cargo from Vietnam to Ukraine by air, rail, sea and road; containers, LCL; customs clearance'",
+    "url": "https://a-f.com.ua/post_services/dostavka-hruzov-yz-vetnama-v-ukraynu",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Forwarder: delivery of cargo from Vietnam to Ukraine by air, rail, sea and road; containers, LCL; customs clearance'"
+ },
+ "cargosupport.com.ua": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'International transport from Vietnam to Ukraine and reverse by air and sea; sea from Ho Chi Minh, Da Nang, Haiphong'",
+    "url": "https://www.cargosupport.com.ua/ua/dostavka-vantazhiv-z-vytnamu/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'International transport from Vietnam to Ukraine and reverse by air and sea; sea from Ho Chi Minh, Da Nang, Haiphong'"
+ },
+ "garantcargo.com.ua": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Logistics expert from Vietnam: air, sea, multimodal Vietnam -> Ukraine; customs clearance, warehousing'",
+    "url": "https://garantcargo.com.ua/st-32-dostavka-z-vyetnamu-v-ukrayinu.html",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Logistics expert from Vietnam: air, sea, multimodal Vietnam -> Ukraine; customs clearance, warehousing'"
+ },
+ "saveprosolutions.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Commercial cargo Vietnam -> Ukraine by sea (20/40/HC from Haiphong, Cat Lai, Cai Mep) and air; LCL consolidation; via Constanta'",
+    "url": "https://saveprosolutions.com/konteinerni-perevezennia-z-vjetnamu",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Commercial cargo Vietnam -> Ukraine by sea (20/40/HC from Haiphong, Cat Lai, Cai Mep) and air; LCL consolidation; via Constanta'"
+ },
+ "importhelp.com.ua": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Freight and customs clearance Vietnam -> Ukraine since 2011: sea from Ho Chi Minh, Cai Mep, Vung Tau; air from Hanoi, Da Nang, HCMC'",
+    "url": "https://www.importhelp.com.ua/region/vietnam",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Freight and customs clearance Vietnam -> Ukraine since 2011: sea from Ho Chi Minh, Cai Mep, Vung Tau; air from Hanoi, Da Nang, HCMC'"
+ },
+ "vmglobalforwarding.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Container shipping from China, Korea, Bangladesh, Vietnam, Thailand etc. to Ukraine/Europe; representative of Ulix Asia'",
+    "url": "https://vmglobalforwarding.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Container shipping from China, Korea, Bangladesh, Vietnam, Thailand etc. to Ukraine/Europe; representative of Ulix Asia'"
+ },
+ "kf.com.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Import from Vietnam to Russia: sea container freight via Ho Chi Minh port, customs clearance, turnkey logistics'",
+    "url": "https://kf.com.ru/geography",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Import from Vietnam to Russia: sea container freight via Ho Chi Minh port, customs clearance, turnkey logistics'"
+ },
+ "transportir.ru": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: '22 years Vietnam-Russia: FCL/LCL from HCMC, Haiphong, Da Nang to Vladivostok/Novorossiysk/St Petersburg; import & export; licensed customs broker'",
+    "url": "https://transportir.ru/services/dostavka-gruzov-iz-vetnama-v-rossiyu/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: '22 years Vietnam-Russia: FCL/LCL from HCMC, Haiphong, Da Nang to Vladivostok/Novorossiysk/St Petersburg; import & export; licensed customs broker'"
+ },
+ "alberani.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Cargo from Vietnam (HCMC, Hanoi, Da Nang) to Russia: sea FCL/LCL to Vladivostok/Novorossiysk/SPb, air SGN/HAN to Moscow, customs'",
+    "url": "https://www.alberani.ru/geo/dostavka-gruzov-iz-vetnama/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Cargo from Vietnam (HCMC, Hanoi, Da Nang) to Russia: sea FCL/LCL to Vladivostok/Novorossiysk/SPb, air SGN/HAN to Moscow, customs'"
+ },
+ "cargoalliance.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'LCL and containers from Vietnam (Hanoi, HCMC, Da Nang) to Russian cities; customs in Vladivostok/Nakhodka'",
+    "url": "https://cargoalliance.ru/vietnam",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'LCL and containers from Vietnam (Hanoi, HCMC, Da Nang) to Russian cities; customs in Vladivostok/Nakhodka'"
+ },
+ "mtl.spb.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea Haiphong/HCMC/Da Nang -> Vladivostok/SPb 25-28 days; VIETNAM-LCL consolidation; direct contracts with VOSCO, Vinalines'",
+    "url": "https://mtl.spb.ru/perevozka-gruzov/po-stranam/mezhdunarodnye/vetnam",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Sea Haiphong/HCMC/Da Nang -> Vladivostok/SPb 25-28 days; VIETNAM-LCL consolidation; direct contracts with VOSCO, Vinalines'"
+ },
+ "lantrans.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Air SGN/HAN -> Moscow and sea HCMC/Haiphong -> Vladivostok/SPb/Novorossiysk; customs representative; inland VN pickup'",
+    "url": "https://lantrans.ru/dostavka-gruzov-v-rossiyu/iz-vetnama/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Air SGN/HAN -> Moscow and sea HCMC/Haiphong -> Vladivostok/SPb/Novorossiysk; customs representative; inland VN pickup'"
+ },
+ "uniflot.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Container transport Vietnam (Haiphong, HCMC) -> Vladivostok/Nakhodka then rail to Moscow/SPb/Novosibirsk; own truck fleet; customs'",
+    "url": "https://uniflot.ru/vietnam",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Container transport Vietnam (Haiphong, HCMC) -> Vladivostok/Nakhodka then rail to Moscow/SPb/Novosibirsk; own truck fleet; customs'"
+ },
+ "brokerpro.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Container rates Vietnam (HCMC, Qui Nhon, Da Nang, Haiphong) -> Vladivostok/Moscow; offices in Vladivostok and Rostov'",
+    "url": "https://brokerpro.ru/international-logistics/container/vietnam/vladivostok/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Container rates Vietnam (HCMC, Qui Nhon, Da Nang, Haiphong) -> Vladivostok/Moscow; offices in Vladivostok and Rostov'"
+ },
+ "tsl-silesia.com.pl": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Container transport Vietnam (Haiphong, HCMC, Danang) -> Poland; import customs clearance, T1 transit'",
+    "url": "https://www.tsl-silesia.com.pl/elementor-strona-18978/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Container transport Vietnam (Haiphong, HCMC, Danang) -> Poland; import customs clearance, T1 transit'"
+ },
+ "pfc24.pl": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Own LCL consolidations and FCL from Vietnam, Thailand, Malaysia, Korea, Japan to Gdansk/Gdynia/Szczecin; AEO, FIATA, IATA'",
+    "url": "https://pfc24.pl/spedycja-morska/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Own LCL consolidations and FCL from Vietnam, Thailand, Malaysia, Korea, Japan to Gdansk/Gdynia/Szczecin; AEO, FIATA, IATA'"
+ },
+ "terramar.pl": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Regular sea routes to/from Asian ports (China, Vietnam, India, South Korea); own customs agency, AEO'",
+    "url": "https://www.terramar.pl/transport-morski/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Regular sea routes to/from Asian ports (China, Vietnam, India, South Korea); own customs agency, AEO'"
+ },
+ "transarya.com.tr": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Turkey-Vietnam sea freight FCL/LCL, Ro-Ro, project; customs in Turkey and Vietnam; door-to-door both ways'",
+    "url": "https://transarya.com.tr/vietnam-denizyolu-tasimaciligi-deniz-nakliye-firmasi/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Turkey-Vietnam sea freight FCL/LCL, Ro-Ro, project; customs in Turkey and Vietnam; door-to-door both ways'"
+ },
+ "furgoninternational.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Weekly sea services Far East (incl. Vietnam) to/from Turkey, FCL/LCL, forwarding'",
+    "url": "https://furgoninternational.com/tr/transport/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Weekly sea services Far East (incl. Vietnam) to/from Turkey, FCL/LCL, forwarding'"
+ },
+ "inter-freight.by": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'LCL and FCL from Vietnam to Belarus (B2B only): sea via Novorossiysk/SPb/Vladivostok, air, rail from Hanoi, multimodal'",
+    "url": "https://inter-freight.by/directions/dostavka-gruzov-iz-stran-azii/dostavka-gruzov-iz-vetnama-v-belarus",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'LCL and FCL from Vietnam to Belarus (B2B only): sea via Novorossiysk/SPb/Vladivostok, air, rail from Hanoi, multimodal'"
+ },
+ "ironsimlog.by": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Cargo from Vietnam to Belarus: LCL, air, sea, oversized and DG; from 100 kg / 1 m3; B2B'",
+    "url": "https://ironsimlog.by/dostavka-gruzov-iz-vetnama/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Cargo from Vietnam to Belarus: LCL, air, sea, oversized and DG; from 100 kg / 1 m3; B2B'"
+ },
+ "log-s.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Vietnam <-> Russia cargo and customs; own office & warehouse in Ho Chi Minh City plus Moscow HQ; sea, rail, air'",
+    "url": "https://log-s.com/gruzoperevozki/azia/vetnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Vietnam <-> Russia cargo and customs; own office & warehouse in Ho Chi Minh City plus Moscow HQ; sea, rail, air'"
+ },
+ "cargov.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea and air from Vietnam (HCMC, Hanoi, Haiphong) to Russia/EAEU; consolidation, export clearance in VN, customs in RF'",
+    "url": "https://cargov.ru/dostavka-gruzov-iz-vetnama/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Sea and air from Vietnam (HCMC, Hanoi, Haiphong) to Russia/EAEU; consolidation, export clearance in VN, customs in RF'"
+ },
+ "tk-ptg.ru": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'FCL/LCL Vietnam (HCMC, Vung Tau) -> Vladivostok/SPb/Baltics; LCL via Riga; air from Hanoi/HCMC/Da Nang; also exports to Vietnam'",
+    "url": "https://tk-ptg.ru/napravleniya-perevozok/vetnam",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'FCL/LCL Vietnam (HCMC, Vung Tau) -> Vladivostok/SPb/Baltics; LCL via Riga; air from Hanoi/HCMC/Da Nang; also exports to Vietnam'"
+ },
+ "gk-westa.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Turnkey import from Vietnam: air SGN/HAN/DAD, sea FCL/LCL from Cat Lai/Haiphong/Cai Mep, Trans-Siberian multimodal; customs'",
+    "url": "https://gk-westa.ru/directions/dostavka-gruzov-iz-vietnama/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Turnkey import from Vietnam: air SGN/HAN/DAD, sea FCL/LCL from Cat Lai/Haiphong/Cai Mep, Trans-Siberian multimodal; customs'"
+ },
+ "gtk-s.ru": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: '20+ years Vietnam cargo: air, LCL, sea from HCMC/Cai Mep/Vung Tau; customs; also reverse direction'",
+    "url": "https://www.gtk-s.ru/logisticheskie-uslugi/mezhdunarodnyie-perevozki/aziya/vetnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: '20+ years Vietnam cargo: air, LCL, sea from HCMC/Cai Mep/Vung Tau; customs; also reverse direction'"
+ },
+ "vm.partners": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'LCL and general cargo from Vietnam (Hanoi, HCMC, Haiphong) to Russia by sea and air with full customs and certification'",
+    "url": "https://vm.partners/services/logistics/routes/vietnam",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'LCL and general cargo from Vietnam (Hanoi, HCMC, Haiphong) to Russia by sea and air with full customs and certification'"
+ }
+}
