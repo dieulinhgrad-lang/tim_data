@@ -127,9 +127,9 @@
   "score": 65,
   "tier": "B",
   "is_forwarder": true,
-  "vietnam_fit": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Vietnam import shipping and customs clearance guide/service to Korea'",
+  "vietnam_fit": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Vietnam import shipping and customs clearance guide/service to Korea'",
   "recommended_services": [],
-  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
   "red_flags": [],
   "reasons": [
    "daily run 2026-12-05: rubric scoring by Claude Code (mode B)"
@@ -151,9 +151,9 @@
   "score": 55,
   "tier": "B",
   "is_forwarder": true,
-  "vietnam_fit": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Shipping from Vietnam to USA service page'",
+  "vietnam_fit": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Shipping from Vietnam to USA service page'",
   "recommended_services": [],
-  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
   "red_flags": [
    "No public email found"
   ],
@@ -165,7 +165,7 @@
   "score": 40,
   "tier": "C",
   "is_forwarder": true,
-  "vietnam_fit": "Nhập vào VN (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'US customs broker/forwarder with Vietnam import service'",
+  "vietnam_fit": "Xuất từ VN (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'US customs broker/forwarder with Vietnam import service'",
   "recommended_services": [],
   "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
   "red_flags": [
@@ -180,9 +180,9 @@
   "score": 55,
   "tier": "B",
   "is_forwarder": true,
-  "vietnam_fit": "Nhập vào VN (tin cậy thấp). Bằng chứng: Website: 'Network page lists Vietnam among partner countries'",
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Network page lists Vietnam among partner countries'",
   "recommended_services": [],
-  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
   "red_flags": [],
   "reasons": [
    "daily run 2026-12-05: rubric scoring by Claude Code (mode B)"
@@ -192,9 +192,9 @@
   "score": 55,
   "tier": "B",
   "is_forwarder": true,
-  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Asia (incl. Vietnam) to Canada sea/air forwarding'",
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Asia (incl. Vietnam) to Canada sea/air forwarding'",
   "recommended_services": [],
-  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
   "red_flags": [
    "No public email found"
   ],
@@ -220,9 +220,9 @@
   "score": 55,
   "tier": "B",
   "is_forwarder": true,
-  "vietnam_fit": "Nhập vào VN (tin cậy thấp). Bằng chứng: Website: 'Asia-Mexico sea freight forwarder (general Asia mention)'",
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Asia-Mexico sea freight forwarder (general Asia mention)'",
   "recommended_services": [],
-  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
   "red_flags": [],
   "reasons": [
    "daily run 2026-12-05: rubric scoring by Claude Code (mode B)"
@@ -232,9 +232,9 @@
   "score": 55,
   "tier": "B",
   "is_forwarder": true,
-  "vietnam_fit": "Nhập vào VN (tin cậy thấp). Bằng chứng: Website: 'Maritime freight from Asia incl. Vietnam (general)'",
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Maritime freight from Asia incl. Vietnam (general)'",
   "recommended_services": [],
-  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
   "red_flags": [],
   "reasons": [
    "daily run 2026-12-05: rubric scoring by Claude Code (mode B)"
@@ -292,9 +292,9 @@
   "score": 45,
   "tier": "C",
   "is_forwarder": true,
-  "vietnam_fit": "Nhập vào VN (tin cậy thấp). Bằng chứng: Website: 'Import forwarding from Asia incl. Vietnam (general)'",
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Import forwarding from Asia incl. Vietnam (general)'",
   "recommended_services": [],
-  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
   "red_flags": [
    "No public email found"
   ],
@@ -330,9 +330,9 @@
   "score": 55,
   "tier": "B",
   "is_forwarder": true,
-  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Import z Wietnamu (import from Vietnam) sea freight page'",
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Import z Wietnamu (import from Vietnam) sea freight page'",
   "recommended_services": [],
-  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
   "red_flags": [
    "No public email found"
   ],
@@ -344,9 +344,9 @@
   "score": 65,
   "tier": "B",
   "is_forwarder": true,
-  "vietnam_fit": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Direct LCL service Ho Chi Minh to Genova'",
+  "vietnam_fit": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Direct LCL service Ho Chi Minh to Genova'",
   "recommended_services": [],
-  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
   "red_flags": [],
   "reasons": [
    "daily run 2026-12-05: rubric scoring by Claude Code (mode B)"
@@ -356,9 +356,9 @@
   "score": 55,
   "tier": "B",
   "is_forwarder": true,
-  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Vietnam route page (cargo transport Vietnam-Russia)'",
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Vietnam route page (cargo transport Vietnam-Russia)'",
   "recommended_services": [],
-  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
   "red_flags": [
    "No public email found"
   ],
@@ -382,9 +382,9 @@
   "score": 55,
   "tier": "B",
   "is_forwarder": true,
-  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Cargo delivery from Vietnam via Vladivostok'",
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Cargo delivery from Vietnam via Vladivostok'",
   "recommended_services": [],
-  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
   "red_flags": [
    "No public email found"
   ],
@@ -410,9 +410,9 @@
   "score": 65,
   "tier": "B",
   "is_forwarder": true,
-  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Air cargo delivery from Vietnam to Kazakhstan (HCMC, Hanoi, Da Nang hubs)'",
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Air cargo delivery from Vietnam to Kazakhstan (HCMC, Hanoi, Da Nang hubs)'",
   "recommended_services": [],
-  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
   "red_flags": [],
   "reasons": [
    "daily run 2026-12-05: rubric scoring by Claude Code (mode B)"
@@ -460,9 +460,9 @@
   "score": 55,
   "tier": "B",
   "is_forwarder": true,
-  "vietnam_fit": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Sea container delivery from Ho Chi Minh / Vung Tau to Odesa/Chornomorsk'",
+  "vietnam_fit": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Sea container delivery from Ho Chi Minh / Vung Tau to Odesa/Chornomorsk'",
   "recommended_services": [],
-  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
   "red_flags": [
    "No public email found"
   ],
@@ -474,9 +474,9 @@
   "score": 55,
   "tier": "B",
   "is_forwarder": true,
-  "vietnam_fit": "Nhập vào VN (tin cậy thấp). Bằng chứng: Website: 'Service network lists Vietnam (indicative)'",
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Service network lists Vietnam (indicative)'",
   "recommended_services": [],
-  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
   "red_flags": [],
   "reasons": [
    "daily run 2026-12-05: rubric scoring by Claude Code (mode B)"
@@ -510,9 +510,9 @@
   "score": 65,
   "tier": "B",
   "is_forwarder": true,
-  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Popular import/export trade lanes include Vietnam; in-house customs brokers'",
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Popular import/export trade lanes include Vietnam; in-house customs brokers'",
   "recommended_services": [],
-  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
   "red_flags": [],
   "reasons": [
    "daily run 2026-12-05: rubric scoring by Claude Code (mode B)"

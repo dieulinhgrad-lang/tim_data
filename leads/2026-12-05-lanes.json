@@ -230,7 +230,7 @@
   "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Import/export services for Greek businesses incl. imports from Vietnam; customs clearance, warehousing Athens/Thessaloniki'"
  },
  "tosomelogis.kr": {
-  "direction": "import_to_vn",
+  "direction": "export_from_vn",
   "modes": [
    "sea",
    "air"
@@ -250,7 +250,7 @@
   ],
   "confidence": "high",
   "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Vietnam import shipping and customs clearance guide/service to Korea'"
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Vietnam import shipping and customs clearance guide/service to Korea'"
  },
  "oeckorea.co.kr": {
   "direction": "both",
@@ -276,7 +276,7 @@
   "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Korea-Vietnam sea/air forwarding service listing'"
  },
  "linkwayfrt.com": {
-  "direction": "import_to_vn",
+  "direction": "export_from_vn",
   "modes": [
    "sea",
    "air"
@@ -296,10 +296,10 @@
   ],
   "confidence": "high",
   "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Shipping from Vietnam to USA service page'"
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Shipping from Vietnam to USA service page'"
  },
  "customs-release.com": {
-  "direction": "import_to_vn",
+  "direction": "export_from_vn",
   "modes": [
    "sea",
    "air"
@@ -319,10 +319,10 @@
   ],
   "confidence": "high",
   "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'US customs broker/forwarder with Vietnam import service'"
+  "summary_vi": "Xuất từ VN (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'US customs broker/forwarder with Vietnam import service'"
  },
  "bkotrans.com": {
-  "direction": "import_to_vn",
+  "direction": "export_from_vn",
   "modes": [
    "sea",
    "air"
@@ -342,10 +342,10 @@
   ],
   "confidence": "low",
   "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy thấp). Bằng chứng: Website: 'Network page lists Vietnam among partner countries'"
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Network page lists Vietnam among partner countries'"
  },
  "titanicglobal.ca": {
-  "direction": "import_to_vn",
+  "direction": "export_from_vn",
   "modes": [
    "sea",
    "air"
@@ -365,7 +365,7 @@
   ],
   "confidence": "medium",
   "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Asia (incl. Vietnam) to Canada sea/air forwarding'"
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Asia (incl. Vietnam) to Canada sea/air forwarding'"
  },
  "ddwlogistics.com": {
   "direction": "both",
@@ -391,7 +391,7 @@
   "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Import/export forwarding incl. Vietnam trade'"
  },
  "teuskan.com": {
-  "direction": "import_to_vn",
+  "direction": "export_from_vn",
   "modes": [
    "sea",
    "air"
@@ -411,10 +411,10 @@
   ],
   "confidence": "low",
   "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy thấp). Bằng chứng: Website: 'Asia-Mexico sea freight forwarder (general Asia mention)'"
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Asia-Mexico sea freight forwarder (general Asia mention)'"
  },
  "cargoback.com": {
-  "direction": "import_to_vn",
+  "direction": "export_from_vn",
   "modes": [
    "sea",
    "air"
@@ -434,7 +434,7 @@
   ],
   "confidence": "low",
   "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy thấp). Bằng chứng: Website: 'Maritime freight from Asia incl. Vietnam (general)'"
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Maritime freight from Asia incl. Vietnam (general)'"
  },
  "whalegloballogistics.com": {
   "direction": "both",
@@ -529,7 +529,7 @@
   "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Thai-Lao-Vietnam reefer transport service'"
  },
  "dms-cargo.com": {
-  "direction": "import_to_vn",
+  "direction": "export_from_vn",
   "modes": [
    "sea",
    "air"
@@ -549,7 +549,7 @@
   ],
   "confidence": "low",
   "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy thấp). Bằng chứng: Website: 'Import forwarding from Asia incl. Vietnam (general)'"
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Import forwarding from Asia incl. Vietnam (general)'"
  },
  "globelink-unimar.com": {
   "direction": "both",
@@ -598,7 +598,7 @@
   "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Transport miedzynarodowy Wietnam (Vietnam international transport) page'"
  },
  "seaoo.com": {
-  "direction": "import_to_vn",
+  "direction": "export_from_vn",
   "modes": [
    "sea",
    "air"
@@ -618,10 +618,10 @@
   ],
   "confidence": "medium",
   "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Import z Wietnamu (import from Vietnam) sea freight page'"
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Import z Wietnamu (import from Vietnam) sea freight page'"
  },
  "groupageone.it": {
-  "direction": "import_to_vn",
+  "direction": "export_from_vn",
   "modes": [
    "sea",
    "air"
@@ -641,10 +641,10 @@
   ],
   "confidence": "high",
   "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Direct LCL service Ho Chi Minh to Genova'"
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Direct LCL service Ho Chi Minh to Genova'"
  },
  "navigatortt.com": {
-  "direction": "import_to_vn",
+  "direction": "export_from_vn",
   "modes": [
    "sea",
    "air"
@@ -664,7 +664,7 @@
   ],
   "confidence": "medium",
   "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Vietnam route page (cargo transport Vietnam-Russia)'"
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Vietnam route page (cargo transport Vietnam-Russia)'"
  },
  "oriensgroup.ru": {
   "direction": "both",
@@ -690,7 +690,7 @@
   "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Import/export countries list includes Vietnam; sea freight, customs'"
  },
  "ecpg.ru": {
-  "direction": "import_to_vn",
+  "direction": "export_from_vn",
   "modes": [
    "sea",
    "air"
@@ -710,7 +710,7 @@
   ],
   "confidence": "medium",
   "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Cargo delivery from Vietnam via Vladivostok'"
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Cargo delivery from Vietnam via Vladivostok'"
  },
  "nordcarrier.dk": {
   "direction": "both",
@@ -736,7 +736,7 @@
   "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Transport Vietnam country page; FCL/LCL via Pangea Network'"
  },
  "aerotc.kz": {
-  "direction": "import_to_vn",
+  "direction": "export_from_vn",
   "modes": [
    "sea",
    "air"
@@ -756,7 +756,7 @@
   ],
   "confidence": "medium",
   "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Air cargo delivery from Vietnam to Kazakhstan (HCMC, Hanoi, Da Nang hubs)'"
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Air cargo delivery from Vietnam to Kazakhstan (HCMC, Hanoi, Da Nang hubs)'"
  },
  "orionshipping.ae": {
   "direction": "both",
@@ -828,7 +828,7 @@
   "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Cargo from Vietnam to Ukraine by sea/air; export to Vietnam'"
  },
  "datrans.com.ua": {
-  "direction": "import_to_vn",
+  "direction": "export_from_vn",
   "modes": [
    "sea",
    "air"
@@ -848,10 +848,10 @@
   ],
   "confidence": "high",
   "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Sea container delivery from Ho Chi Minh / Vung Tau to Odesa/Chornomorsk'"
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Sea container delivery from Ho Chi Minh / Vung Tau to Odesa/Chornomorsk'"
  },
  "frequentshipping.com": {
-  "direction": "import_to_vn",
+  "direction": "export_from_vn",
   "modes": [
    "sea",
    "air"
@@ -871,7 +871,7 @@
   ],
   "confidence": "low",
   "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy thấp). Bằng chứng: Website: 'Service network lists Vietnam (indicative)'"
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Service network lists Vietnam (indicative)'"
  },
  "aerostar.by": {
   "direction": "both",
@@ -920,7 +920,7 @@
   "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Forwarding to UAE, Qatar, China, Vietnam and back'"
  },
  "stellarint.co.nz": {
-  "direction": "import_to_vn",
+  "direction": "export_from_vn",
   "modes": [
    "sea",
    "air"
@@ -940,7 +940,7 @@
   ],
   "confidence": "medium",
   "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Popular import/export trade lanes include Vietnam; in-house customs brokers'"
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Popular import/export trade lanes include Vietnam; in-house customs brokers'"
  },
  "perryson.com": {
   "direction": "both",
