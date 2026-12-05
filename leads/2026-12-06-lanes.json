@@ -114,29 +114,6 @@
   "sources_agree": null,
   "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Taiwan to Vietnam sea freight DDP: Keelung/Kaohsiung to Ho Chi Minh/Haiphong, Vietnam import clearance and delivery'"
  },
- "t3ex-tec.com": {
-  "direction": "both",
-  "modes": [
-   "sea",
-   "air"
-  ],
-  "vn_gateways": [],
-  "counterpart_gateways": [],
-  "commodities": [],
-  "frequency_hint": null,
-  "has_vietnam_office": true,
-  "vietnam_partners": [],
-  "evidence": [
-   {
-    "claim": "Website: 'TEC Logistics VN Co. Hanoi/HCMC; Vietnam-Taiwan air/sea, Vietnam-China trucking, export to US'",
-    "url": "https://t3ex-tec.com/tecvietnam/",
-    "source": "company_site"
-   }
-  ],
-  "confidence": "high",
-  "sources_agree": null,
-  "summary_vi": "Cả nhập & xuất (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'TEC Logistics VN Co. Hanoi/HCMC; Vietnam-Taiwan air/sea, Vietnam-China trucking, export to US'"
- },
  "dnelogistics.com.my": {
   "direction": "export_from_vn",
   "modes": [

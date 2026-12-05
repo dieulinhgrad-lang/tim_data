@@ -68,20 +68,6 @@
    "daily run 2026-12-06: rubric scoring by Claude Code (mode B)"
   ]
  },
- "t3ex-tec.com": {
-  "score": 55,
-  "tier": "B",
-  "is_forwarder": true,
-  "vietnam_fit": "Cả nhập & xuất (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'TEC Logistics VN Co. Hanoi/HCMC; Vietnam-Taiwan air/sea, Vietnam-China trucking, export to US'",
-  "recommended_services": [],
-  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
-  "red_flags": [
-   "Already has own office/subsidiary in Vietnam"
-  ],
-  "reasons": [
-   "daily run 2026-12-06: rubric scoring by Claude Code (mode B)"
-  ]
- },
  "dnelogistics.com.my": {
   "score": 65,
   "tier": "B",
