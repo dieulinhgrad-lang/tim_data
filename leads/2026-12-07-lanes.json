@@ -1,0 +1,577 @@
+{
+ "suzue.co.jp": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Vietnam JV VIJACO in Haiphong: NVOCC, buyers consolidation, customs, trucking, CY; Japan-Vietnam international transport'",
+    "url": "http://www.suzue.co.jp/service/detail/04/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Vietnam JV VIJACO in Haiphong: NVOCC, buyers consolidation, customs, trucking, CY; Japan-Vietnam international transport'"
+ },
+ "laonglobal.net": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Korean forwarder: Southeast Asia sea/air import-export incl. Vietnam Haiphong and Ho Chi Minh LCL and FCL'",
+    "url": "https://www.forwarder.kr/biz/41829",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Korean forwarder: Southeast Asia sea/air import-export incl. Vietnam Haiphong and Ho Chi Minh LCL and FCL'"
+ },
+ "kuaiyou56.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'China to Vietnam dedicated line: sea to Ho Chi Minh/Haiphong, land via Dongxing to Hanoi, air; double clearance DDP door to door'",
+    "url": "https://www.kuaiyou56.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'China to Vietnam dedicated line: sea to Ho Chi Minh/Haiphong, land via Dongxing to Hanoi, air; double clearance DDP door to door'"
+ },
+ "hmalogic.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Vietnam to USA: supplier pickup, origin consolidation, FCL/LCL/air, export documentation, US customs and delivery'",
+    "url": "https://www.hmalogic.com/asia-north-america-freight-forwarding/shipping-vietnam-to-usa/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Vietnam to USA: supplier pickup, origin consolidation, FCL/LCL/air, export documentation, US customs and delivery'"
+ },
+ "dxshtb.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Customs broker at Dongxing Second Bridge port; China-Vietnam cross-border land transport, import/export customs, forwarding, warehousing, C/O'",
+    "url": "https://www.dxshtb.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Customs broker at Dongxing Second Bridge port; China-Vietnam cross-border land transport, import/export customs, forwarding, warehousing, C/O'"
+ },
+ "sscargoship.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Thailand-Vietnam-Laos import/export shipping; pickup points in Thailand and Vietnam, daily cross-border trucking'",
+    "url": "https://sscargoship.com/%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%A3%E0%B8%B2",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Thailand-Vietnam-Laos import/export shipping; pickup points in Thailand and Vietnam, daily cross-border trucking'"
+ },
+ "mobl-logistics.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Cross-border FTL/LTL Thailand/Vietnam (Import-Export) 3-4 days FTL, 5-6 days LTL; 240 trucks; Laem Chabang office'",
+    "url": "https://www.mobl-logistics.com/CROSS%20BORDER/67d26966dec2b80013dd5618/langEN",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Cross-border FTL/LTL Thailand/Vietnam (Import-Export) 3-4 days FTL, 5-6 days LTL; 240 trucks; Laem Chabang office'"
+ },
+ "cmsthailand.co.th": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Cross border LTL/FTL from Thailand hub to Cambodia, Laos, Myanmar, Vietnam with in-house customs brokerage'",
+    "url": "https://www.cmsthailand.co.th/crossborder?lang=th",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Cross border LTL/FTL from Thailand hub to Cambodia, Laos, Myanmar, Vietnam with in-house customs brokerage'"
+ },
+ "starglobalexpress.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Import from Ho Chi Minh Vietnam to Indonesia door to door by sea and air, customs clearance included'",
+    "url": "https://www.starglobalexpress.com/jasa-import-barang-dari-ho-chi-minh-vietnam-door-to-door-murah-aman-star-global-express/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Import from Ho Chi Minh Vietnam to Indonesia door to door by sea and air, customs clearance included'"
+ },
+ "importborongan.id": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Forwarding and door-to-door import from Vietnam to Indonesia by sea and air; customs, trucking, warehousing'",
+    "url": "https://importborongan.id/jasa-import-barang-vietnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Forwarding and door-to-door import from Vietnam to Indonesia by sea and air; customs, trucking, warehousing'"
+ },
+ "arintltd.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Licensed C&F and freight forwarder (BAFFA MBR/1510); active trade corridor Vietnam to Bangladesh, sea 10-14 days via SIN/PKG, air 24-36h'",
+    "url": "https://arintltd.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Licensed C&F and freight forwarder (BAFFA MBR/1510); active trade corridor Vietnam to Bangladesh, sea 10-14 days via SIN/PKG, air 24-36h'"
+ },
+ "navire.com.pk": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Freight forwarder; successful import delivery of ATM/CDM machines from Vietnam to Karachi incl. customs coordination (company LinkedIn post)'",
+    "url": "https://www.linkedin.com/posts/navire-logistics_navireshippingservices-vietnamtokarachi-activity-7501177693749620738-7HP_",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Freight forwarder; successful import delivery of ATM/CDM machines from Vietnam to Karachi incl. customs coordination (company LinkedIn post)'"
+ },
+ "barnfort.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Seamless shipping from India, Vietnam & Pakistan to Nigeria; air consolidation Ho Chi Minh to Lagos, sea LCL/groupage Vietnam to Nigeria, customs clearance'",
+    "url": "https://www.barnfort.com/freight-forwarding/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Seamless shipping from India, Vietnam & Pakistan to Nigeria; air consolidation Ho Chi Minh to Lagos, sea LCL/groupage Vietnam to Nigeria, customs clearance'"
+ },
+ "hagens.co.za": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Asia-Africa freight forwarding: FCL/LCL and air from Asian origins incl. Vietnam to Durban/Cape Town, SARS clearance; seeks reciprocal Asian agents'",
+    "url": "https://www.hagens.co.za/asia-africa-freight.html",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Asia-Africa freight forwarding: FCL/LCL and air from Asian origins incl. Vietnam to Durban/Cape Town, SARS clearance; seeks reciprocal Asian agents'"
+ },
+ "taisu-tb.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Cargo from Vietnam to Russia: HCMC/Hanoi/Haiphong to Moscow by air, sea FCL and rail; turnkey customs clearance'",
+    "url": "https://taisu-tb.ru/shipment/vietnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Cargo from Vietnam to Russia: HCMC/Hanoi/Haiphong to Moscow by air, sea FCL and rail; turnkey customs clearance'"
+ },
+ "vietcargo.ru": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Cargo delivery and customs Vietnam <-> Russia (EAEU); HQ and consolidation warehouse in Moscow, warehouse in HCMC/Hanoi; air, sea, rail'",
+    "url": "https://vietcargo.ru/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Cargo delivery and customs Vietnam <-> Russia (EAEU); HQ and consolidation warehouse in Moscow, warehouse in HCMC/Hanoi; air, sea, rail'"
+ },
+ "digitalshipping-asia.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Digital forwarder: transport arrangement and import customs clearance in Ho Chi Minh and Haiphong, China and ASEAN network'",
+    "url": "https://digitalshipping-asia.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Digital forwarder: transport arrangement and import customs clearance in Ho Chi Minh and Haiphong, China and ASEAN network'"
+ },
+ "groupe-bbl.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'French forwarding group with overseas offices in Hanoi (han@bbl-galax.com) and Ho Chi Minh (sgn@bbl-galax.com); import/export and customs in Le Havre/Marseille'",
+    "url": "https://groupe-bbl.com/nos-implantations-reseau-mondial-groupe-bbl/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'French forwarding group with overseas offices in Hanoi (han@bbl-galax.com) and Ho Chi Minh (sgn@bbl-galax.com); import/export and customs in Le Havre/Marseille'"
+ },
+ "nobleline.ae": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Bi-directional ocean and air NVOCC forwarding Jebel Ali <-> Southeast Asia incl. Hai Phong and Ho Chi Minh City (Vietnam corridor)'",
+    "url": "https://nobleline.ae/trade-lanes/uae-to-southeast-asia/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Bi-directional ocean and air NVOCC forwarding Jebel Ali <-> Southeast Asia incl. Hai Phong and Ho Chi Minh City (Vietnam corridor)'"
+ },
+ "sabelatransshipping.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea shipments from Vietnam (HCMC, Hai Phong, Da Nang) to Mumbai/Nhava Sheva, FCL/LCL, customs clearance; offices Kochi and Navi Mumbai'",
+    "url": "https://sabelatransshipping.com/sea-shipments-from-vietnam-to-mumbai/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Sea shipments from Vietnam (HCMC, Hai Phong, Da Nang) to Mumbai/Nhava Sheva, FCL/LCL, customs clearance; offices Kochi and Navi Mumbai'"
+ },
+ "unitedprosper.com.tw": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea forwarding China/Vietnam/Taiwan FCL/LCL, China-Vietnam land transport with VN customs clearance, warehouses in China and Vietnam'",
+    "url": "https://www.unitedprosper.com.tw/service/logistics-customs-declaration/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Sea forwarding China/Vietnam/Taiwan FCL/LCL, China-Vietnam land transport with VN customs clearance, warehouses in China and Vietnam'"
+ },
+ "a1freightforwarding.ca": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'LCL ocean freight from Toronto/Montreal/Vancouver to Haiphong, Hanoi, Ho Chi Minh; Vietnam clearance via destination agent'",
+    "url": "https://a1freightforwarding.ca/international-shipping-to-country-vietnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'LCL ocean freight from Toronto/Montreal/Vancouver to Haiphong, Hanoi, Ho Chi Minh; Vietnam clearance via destination agent'"
+ },
+ "canaantransport.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Export from Vietnam to Canada and import to Vietnam from Canada; CIFFA, IATA member, licensed customs broker'",
+    "url": "https://www.canaantransport.com/about/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Export from Vietnam to Canada and import to Vietnam from Canada; CIFFA, IATA member, licensed customs broker'"
+ },
+ "gatewaylines.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'NVOCC LCL lanes Ho Chi Minh City to Los Angeles and 15 other US cities; US customs via licensed brokers'",
+    "url": "https://lcl.gatewaylines.com/lanes/ho-chi-minh-city-to-los-angeles",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'NVOCC LCL lanes Ho Chi Minh City to Los Angeles and 15 other US cities; US customs via licensed brokers'"
+ },
+ "myexpressfreight.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'FCL/LCL Asia-Pacific to USA incl. Vietnam (Cat Lai, Haiphong, Da Nang), HCMC-Los Angeles 18-22 days'",
+    "url": "https://myexpressfreight.com/pages/asia.html",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'FCL/LCL Asia-Pacific to USA incl. Vietnam (Cat Lai, Haiphong, Da Nang), HCMC-Los Angeles 18-22 days'"
+ }
+}
