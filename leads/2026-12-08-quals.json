@@ -319,9 +319,9 @@
   "score": 65,
   "tier": "B",
   "is_forwarder": true,
-  "vietnam_fit": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'NVOCC and freight consolidator; weekly sailings from Brazil, China, Hong Kong, India, Panama, ... Taiwan and Vietnam for imports to Jamaica'",
+  "vietnam_fit": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'NVOCC and freight consolidator; weekly sailings from Brazil, China, Hong Kong, India, Panama, ... Taiwan and Vietnam for imports to Jamaica'",
   "recommended_services": [],
-  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
   "red_flags": [],
   "reasons": [
    "daily run 2026-12-08: rubric scoring by Claude Code (mode B)"

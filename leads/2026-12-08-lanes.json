@@ -575,7 +575,7 @@
   "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Ocean freight ex-Vietnam (HCM) to Karachi, Chittagong, Colombo with weekly sailings, forwarding and customs documentation support'"
  },
  "caribbeanfreighthandlers.com": {
-  "direction": "import_to_vn",
+  "direction": "export_from_vn",
   "modes": [
    "sea",
    "air"
@@ -595,7 +595,7 @@
   ],
   "confidence": "high",
   "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'NVOCC and freight consolidator; weekly sailings from Brazil, China, Hong Kong, India, Panama, ... Taiwan and Vietnam for imports to Jamaica'"
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'NVOCC and freight consolidator; weekly sailings from Brazil, China, Hong Kong, India, Panama, ... Taiwan and Vietnam for imports to Jamaica'"
  },
  "spsexpress.com.tw": {
   "direction": "import_to_vn",
