@@ -551,29 +551,6 @@
   "sources_agree": null,
   "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Consolidation service from Ho Chi Minh (and other Asian ports) to Chattogram'"
  },
- "sps-tw.com.tw": {
-  "direction": "import_to_vn",
-  "modes": [
-   "sea",
-   "air"
-  ],
-  "vn_gateways": [],
-  "counterpart_gateways": [],
-  "commodities": [],
-  "frequency_hint": null,
-  "has_vietnam_office": false,
-  "vietnam_partners": [],
-  "evidence": [
-   {
-    "claim": "Website: 'Taiwan to Vietnam sea freight FCL/LCL with duty-inclusive clearance; FCL rates Taichung/Kaohsiung/Keelung to Ho Chi Minh, Haiphong, Da Nang'",
-    "url": "https://www.sps-tw.com.tw/precautions14.html",
-    "source": "company_site"
-   }
-  ],
-  "confidence": "high",
-  "sources_agree": null,
-  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Taiwan to Vietnam sea freight FCL/LCL with duty-inclusive clearance; FCL rates Taichung/Kaohsiung/Keelung to Ho Chi Minh, Haiphong, Da Nang'"
- },
  "dayacologistik.com": {
   "direction": "export_from_vn",
   "modes": [
