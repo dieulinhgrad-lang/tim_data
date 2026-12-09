@@ -1,0 +1,416 @@
+{
+ "falconslogistics-ph.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'International freight forwarder for global sourcing; network origins list includes Vietnam'",
+    "url": "https://www.falconslogistics-ph.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'International freight forwarder for global sourcing; network origins list includes Vietnam'"
+ },
+ "eurasialog.ru": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Vietnam-Russia direct rail service (import, export): Hanoi/Haiphong/Ho Chi Minh - Moscow/St Petersburg; agents in Vietnam; ARE member, FIATA docs'",
+    "url": "https://eurasialog.ru/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Vietnam-Russia direct rail service (import, export): Hanoi/Haiphong/Ho Chi Minh - Moscow/St Petersburg; agents in Vietnam; ARE member, FIATA docs'"
+ },
+ "rail-trust.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Regular sea container shipments from Haiphong and Ho Chi Minh via Vladivostok, Nakhodka, Novorossiysk to Russian cities'",
+    "url": "https://rail-trust.ru/vietnam",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Regular sea container shipments from Haiphong and Ho Chi Minh via Vladivostok, Nakhodka, Novorossiysk to Russian cities'"
+ },
+ "asiacargo.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Turnkey cargo transport Vietnam to Russia: pickup Hanoi/HCMC/Da Nang, consolidation, sea via Vladivostok or rail, own customs declarations'",
+    "url": "https://asiacargo.ru/services/vietnam",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Turnkey cargo transport Vietnam to Russia: pickup Hanoi/HCMC/Da Nang, consolidation, sea via Vladivostok or rail, own customs declarations'"
+ },
+ "west-all.ru": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Multimodal freight to/from Vietnam: sea from Ho Chi Minh/Haiphong to Vladivostok/Vostochny then rail; export from Russia to Vietnam also offered'",
+    "url": "https://west-all.ru/tariffs/vietnam/multimodal_vt/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Multimodal freight to/from Vietnam: sea from Ho Chi Minh/Haiphong to Vladivostok/Vostochny then rail; export from Russia to Vietnam also offered'"
+ },
+ "unitra-gamma.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Container shipping from Ho Chi Minh, Haiphong, Da Nang to Vladivostok, St Petersburg, Novorossiysk with customs support; 700+ TEU/month'",
+    "url": "https://unitra-gamma.ru/napravleniya/kontejnernye-perevozki-iz-vetnama/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Container shipping from Ho Chi Minh, Haiphong, Da Nang to Vladivostok, St Petersburg, Novorossiysk with customs support; 700+ TEU/month'"
+ },
+ "lcs.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Consolidated cargo from Vietnam 1-2 times weekly: export clearance in VN, sea to Vladivostok, multimodal to Moscow/St Petersburg, air; customs in RF and Belarus'",
+    "url": "https://lcs.ru/services/consolidated-cargo/vietnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Consolidated cargo from Vietnam 1-2 times weekly: export clearance in VN, sea to Vladivostok, multimodal to Moscow/St Petersburg, air; customs in RF and Belarus'"
+ },
+ "vtm-logistics.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Cargo delivery from Vietnam to Russia by sea (Da Nang/HCMC to St Petersburg/Novorossiysk), air (SGN/HAN/HPH/DAD) and rail Hanoi-Moscow; customs clearance'",
+    "url": "https://vtm-logistics.ru/international-transport/strany-azii/vetnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Cargo delivery from Vietnam to Russia by sea (Da Nang/HCMC to St Petersburg/Novorossiysk), air (SGN/HAN/HPH/DAD) and rail Hanoi-Moscow; customs clearance'"
+ },
+ "rusmarine.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Freight from Vietnam to Russia by sea (HCMC-St Petersburg/Vladivostok), air (HCMC/Hanoi-Moscow), rail via China; customs clearance'",
+    "url": "https://www.rusmarine.ru/dostavka-gruzov-iz-vietnama/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Freight from Vietnam to Russia by sea (HCMC-St Petersburg/Vladivostok), air (HCMC/Hanoi-Moscow), rail via China; customs clearance'"
+ },
+ "dtod.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Consolidated cargo from Vietnam from EUR210/m3; pickup any city in Vietnam; air, sea and rail; turnkey customs clearance'",
+    "url": "https://www.dtod.ru/service/dostavka-sbornyh-gruzov-iz-vetnama/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Consolidated cargo from Vietnam from EUR210/m3; pickup any city in Vietnam; air, sea and rail; turnkey customs clearance'"
+ },
+ "unotrans.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Export from Russia to Vietnam: sea containers St Petersburg to Ho Chi Minh/Haiphong, LCL, air Pulkovo to Hanoi/Da Nang/HCMC'",
+    "url": "https://unotrans.com/cases/stati/eksport-vo-vetnam.html",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Export from Russia to Vietnam: sea containers St Petersburg to Ho Chi Minh/Haiphong, LCL, air Pulkovo to Hanoi/Da Nang/HCMC'"
+ },
+ "onlogsystem.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Turnkey delivery from Russia to Vietnam: sea (Vladivostok/St Petersburg/Novorossiysk to HCMC/Haiphong/Cai Mep), air, LCL, reefer; export customs'",
+    "url": "https://onlogsystem.com/ru/dostavka/v-aziyu/vo-vjetnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Turnkey delivery from Russia to Vietnam: sea (Vladivostok/St Petersburg/Novorossiysk to HCMC/Haiphong/Cai Mep), air, LCL, reefer; export customs'"
+ },
+ "credotrans.ru": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea container shipping to/from Vietnam via St Petersburg/Ust-Luga and Novorossiysk; HCMC, Vung Tau, Cai Mep, Da Nang, Haiphong'",
+    "url": "https://credotrans.ru/gruzoperevozki/morskie-kontejnernye-perevozki-v-iz-vetnama",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Sea container shipping to/from Vietnam via St Petersburg/Ust-Luga and Novorossiysk; HCMC, Vung Tau, Cai Mep, Da Nang, Haiphong'"
+ },
+ "stalogistic.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Delivery from Southeast Asia to Belarus incl. Vietnam: air freight and multimodal sea via Baltic/Russian ports, consolidation with agents'",
+    "url": "https://stalogistic.com/geography/yuva/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Delivery from Southeast Asia to Belarus incl. Vietnam: air freight and multimodal sea via Baltic/Russian ports, consolidation with agents'"
+ },
+ "bzt.by": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Multimodal Ho Chi Minh/Haiphong to Vostochny by sea then rail to Belarus (27-31 days); imports electronics, coffee, rice; exports Belarus potash to the region'",
+    "url": "https://bzt.by/yugo-vostochnaya-aziya/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Multimodal Ho Chi Minh/Haiphong to Vostochny by sea then rail to Belarus (27-31 days); imports electronics, coffee, rice; exports Belarus potash to the region'"
+ },
+ "gdl.by": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Turnkey delivery from Vietnam to Belarus: air HAN/SGN to Minsk, sea to Vladivostok plus rail, customs support'",
+    "url": "https://gdl.by/dostavka-iz-vetnama-indii-i-korei/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Turnkey delivery from Vietnam to Belarus: air HAN/SGN to Minsk, sea to Vladivostok plus rail, customs support'"
+ },
+ "transnetlogistics.net": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Agent network covering Asia incl. Vietnam; FCL and LCL consolidation from Asia to Guatemala and Central America with customs clearance'",
+    "url": "https://transnetlogistics.net/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Agent network covering Asia incl. Vietnam; FCL and LCL consolidation from Asia to Guatemala and Central America with customs clearance'"
+ },
+ "khanjintrans.mn": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Mongolian international forwarder with 100+ agents in 80+ countries; Vietnam listed among agent/partner countries for container freight from Asia'",
+    "url": "https://khanjintrans.mn/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy thấp). Bằng chứng: Website: 'Mongolian international forwarder with 100+ agents in 80+ countries; Vietnam listed among agent/partner countries for container freight from Asia'"
+ }
+}

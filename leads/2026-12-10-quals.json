@@ -1,0 +1,226 @@
+{
+ "falconslogistics-ph.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'International freight forwarder for global sourcing; network origins list includes Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "eurasialog.ru": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Vietnam-Russia direct rail service (import, export): Hanoi/Haiphong/Ho Chi Minh - Moscow/St Petersburg; agents in Vietnam; ARE member, FIATA docs'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "rail-trust.ru": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Regular sea container shipments from Haiphong and Ho Chi Minh via Vladivostok, Nakhodka, Novorossiysk to Russian cities'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "asiacargo.ru": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Turnkey cargo transport Vietnam to Russia: pickup Hanoi/HCMC/Da Nang, consolidation, sea via Vladivostok or rail, own customs declarations'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "west-all.ru": {
+  "score": 60,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Multimodal freight to/from Vietnam: sea from Ho Chi Minh/Haiphong to Vladivostok/Vostochny then rail; export from Russia to Vietnam also offered'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "unitra-gamma.ru": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Container shipping from Ho Chi Minh, Haiphong, Da Nang to Vladivostok, St Petersburg, Novorossiysk with customs support; 700+ TEU/month'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "lcs.ru": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Consolidated cargo from Vietnam 1-2 times weekly: export clearance in VN, sea to Vladivostok, multimodal to Moscow/St Petersburg, air; customs in RF and Belarus'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "vtm-logistics.ru": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Cargo delivery from Vietnam to Russia by sea (Da Nang/HCMC to St Petersburg/Novorossiysk), air (SGN/HAN/HPH/DAD) and rail Hanoi-Moscow; customs clearance'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "rusmarine.ru": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Freight from Vietnam to Russia by sea (HCMC-St Petersburg/Vladivostok), air (HCMC/Hanoi-Moscow), rail via China; customs clearance'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "dtod.ru": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Consolidated cargo from Vietnam from EUR210/m3; pickup any city in Vietnam; air, sea and rail; turnkey customs clearance'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "unotrans.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Export from Russia to Vietnam: sea containers St Petersburg to Ho Chi Minh/Haiphong, LCL, air Pulkovo to Hanoi/Da Nang/HCMC'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "onlogsystem.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Turnkey delivery from Russia to Vietnam: sea (Vladivostok/St Petersburg/Novorossiysk to HCMC/Haiphong/Cai Mep), air, LCL, reefer; export customs'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "credotrans.ru": {
+  "score": 60,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Sea container shipping to/from Vietnam via St Petersburg/Ust-Luga and Novorossiysk; HCMC, Vung Tau, Cai Mep, Da Nang, Haiphong'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "stalogistic.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Delivery from Southeast Asia to Belarus incl. Vietnam: air freight and multimodal sea via Baltic/Russian ports, consolidation with agents'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "bzt.by": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Multimodal Ho Chi Minh/Haiphong to Vostochny by sea then rail to Belarus (27-31 days); imports electronics, coffee, rice; exports Belarus potash to the region'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "gdl.by": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Turnkey delivery from Vietnam to Belarus: air HAN/SGN to Minsk, sea to Vladivostok plus rail, customs support'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "transnetlogistics.net": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Agent network covering Asia incl. Vietnam; FCL and LCL consolidation from Asia to Guatemala and Central America with customs clearance'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "khanjintrans.mn": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy thấp). Bằng chứng: Website: 'Mongolian international forwarder with 100+ agents in 80+ countries; Vietnam listed among agent/partner countries for container freight from Asia'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-10: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}
