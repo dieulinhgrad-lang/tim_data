@@ -1,0 +1,278 @@
+{
+ "plkcargo.ru": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Delivery of cargo to Vietnam and in reverse direction (Hanoi, HCMC, Nha Trang), mainly air from Moscow/SPb, also sea, road, rail'",
+    "url": "https://novosibirsk.plkcargo.ru/uslugi/dostavka-gruzov-vo-vietnam",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Delivery of cargo to Vietnam and in reverse direction (Hanoi, HCMC, Nha Trang), mainly air from Moscow/SPb, also sea, road, rail'"
+ },
+ "mtlship.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'FCL/LCL from Japan on main routes incl. Vietnam (Haiphong) with competitive ocean rates; also Busan/Taiwan/Vietnam to Vladivostok'",
+    "url": "https://jpn.mtlship.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'FCL/LCL from Japan on main routes incl. Vietnam (Haiphong) with competitive ocean rates; also Busan/Taiwan/Vietnam to Vladivostok'"
+ },
+ "highwaylogis.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Established Ho Chi Minh & Hanoi offices 2007; branches in Haiphong and Ho Chi Minh; sea/air/3PL and Japan-China-Vietnam cross trade'",
+    "url": "https://www.highwaylogis.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Established Ho Chi Minh & Hanoi offices 2007; branches in Haiphong and Ho Chi Minh; sea/air/3PL and Japan-China-Vietnam cross trade'"
+ },
+ "riveredge.ae": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Network coverage Far East: China, Malaysia, Singapore, Vietnam, Thailand...; origin cargo handling, ocean/air freight, destination handling'",
+    "url": "https://www.riveredge.ae/global-network/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Network coverage Far East: China, Malaysia, Singapore, Vietnam, Thailand...; origin cargo handling, ocean/air freight, destination handling'"
+ },
+ "seracomex.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Agent network of allies around the world includes Vietnam (with China, Korea, Taiwan, India...)'",
+    "url": "https://seracomex.com/en/red-de-agentes/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Agent network of allies around the world includes Vietnam (with China, Korea, Taiwan, India...)'"
+ },
+ "pks-sa.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea transport FCL/LCL; TOP 5 destinations include Far East: China, Korea, Vietnam, Taiwan; own customs agency; WCA member'",
+    "url": "https://pks-sa.com/en/sea-transport/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Sea transport FCL/LCL; TOP 5 destinations include Far East: China, Korea, Vietnam, Taiwan; own customs agency; WCA member'"
+ },
+ "vision-kw.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea/air freight import & export to Kuwait via worldwide network of expert agents incl. Vietnam'",
+    "url": "https://vision-kw.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Sea/air freight import & export to Kuwait via worldwide network of expert agents incl. Vietnam'"
+ },
+ "macnels.com.sg": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'NVOCC and forwarding network with offices in Singapore, Malaysia, Thailand, Philippines, Cambodia, Vietnam, India, UAE...; LCL/FCL consolidation'",
+    "url": "https://macnels.com.sg/home",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'NVOCC and forwarding network with offices in Singapore, Malaysia, Thailand, Philippines, Cambodia, Vietnam, India, UAE...; LCL/FCL consolidation'"
+ },
+ "wto.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea, air, inland freight & customs; offices in 18 countries incl. Vietnam (Asia network with China, India, Taiwan, Turkey); FIATA, IATA member'",
+    "url": "https://www.wto.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Sea, air, inland freight & customs; offices in 18 countries incl. Vietnam (Asia network with China, India, Taiwan, Turkey); FIATA, IATA member'"
+ },
+ "nanamishipping.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Freight forwarding FCL/LCL/RORO/breakbulk; shipping agency services through own local offices in Vietnam, Belgium, Portugal, Cape Verde, Ghana'",
+    "url": "https://nanamishipping.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Freight forwarding FCL/LCL/RORO/breakbulk; shipping agency services through own local offices in Vietnam, Belgium, Portugal, Cape Verde, Ghana'"
+ },
+ "goshipping.gr": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Exclusive LCL service from Far East ports to Greece; SEKO Asia-Southern Europe LCL (origins incl. Hochiminh, Haiphong, Danang) with Go Shipping as Greek destination partner'",
+    "url": "https://www.sekologistics.com/hk-en/services/freight-forwarding/ocean-freight-forwarding/lcl-service/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy thấp). Bằng chứng: Website: 'Exclusive LCL service from Far East ports to Greece; SEKO Asia-Southern Europe LCL (origins incl. Hochiminh, Haiphong, Danang) with Go Shipping as Greek destination partner'"
+ },
+ "ibertransit.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea freight FCL/LCL import & export; Far East port list includes VIETNAM: Haiphong, Ho Chi Minh City; FM, SFN, WWPC alliances'",
+    "url": "https://ibertransit.com/fr/transport-maritime/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Sea freight FCL/LCL import & export; Far East port list includes VIETNAM: Haiphong, Ho Chi Minh City; FM, SFN, WWPC alliances'"
+ }
+}

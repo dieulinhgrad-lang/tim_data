@@ -1,0 +1,157 @@
+{
+ "plkcargo.ru": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Delivery of cargo to Vietnam and in reverse direction (Hanoi, HCMC, Nha Trang), mainly air from Moscow/SPb, also sea, road, rail'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-12: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "mtlship.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'FCL/LCL from Japan on main routes incl. Vietnam (Haiphong) with competitive ocean rates; also Busan/Taiwan/Vietnam to Vladivostok'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-12: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "highwaylogis.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Established Ho Chi Minh & Hanoi offices 2007; branches in Haiphong and Ho Chi Minh; sea/air/3PL and Japan-China-Vietnam cross trade'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-12: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "riveredge.ae": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Network coverage Far East: China, Malaysia, Singapore, Vietnam, Thailand...; origin cargo handling, ocean/air freight, destination handling'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-12: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "seracomex.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Agent network of allies around the world includes Vietnam (with China, Korea, Taiwan, India...)'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-12: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "pks-sa.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Sea transport FCL/LCL; TOP 5 destinations include Far East: China, Korea, Vietnam, Taiwan; own customs agency; WCA member'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-12: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "vision-kw.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Sea/air freight import & export to Kuwait via worldwide network of expert agents incl. Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-12: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "macnels.com.sg": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'NVOCC and forwarding network with offices in Singapore, Malaysia, Thailand, Philippines, Cambodia, Vietnam, India, UAE...; LCL/FCL consolidation'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-12: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "wto.com": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Sea, air, inland freight & customs; offices in 18 countries incl. Vietnam (Asia network with China, India, Taiwan, Turkey); FIATA, IATA member'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-12: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "nanamishipping.com": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Freight forwarding FCL/LCL/RORO/breakbulk; shipping agency services through own local offices in Vietnam, Belgium, Portugal, Cape Verde, Ghana'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-12: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "goshipping.gr": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy thấp). Bằng chứng: Website: 'Exclusive LCL service from Far East ports to Greece; SEKO Asia-Southern Europe LCL (origins incl. Hochiminh, Haiphong, Danang) with Go Shipping as Greek destination partner'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-12: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "ibertransit.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Sea freight FCL/LCL import & export; Far East port list includes VIETNAM: Haiphong, Ho Chi Minh City; FM, SFN, WWPC alliances'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-12: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}
