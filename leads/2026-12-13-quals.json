@@ -1,0 +1,139 @@
+{
+ "mengma-logistics.cn": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Ocean FCL/LCL DDP door service; Vietnam: Shenzhen/Guangzhou/Xiamen to Ho Chi Minh/Haiphong/Da Nang 5-9 days, sea/land combined, DDP to door'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-13: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "ata-shipping.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'FCL from Haiphong/Ho Chi Minh to Los Angeles, New York, Miami, Houston, Chicago; customs clearance & door delivery in USA; US FMC/Canada CBSA licensed'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-13: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "usl.us.com": {
+  "score": 60,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Transpacific lane both directions; Vietnam to USA from Ho Chi Minh City and Hai Phong (LCL furniture/apparel) and USA to Vietnam (cotton, wood, machinery, food)'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-13: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "uniconsol.in": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Import LCL consolidation to Nhava Sheva, Chennai, Kolkata; sea LCL services list incl. Ho Chi Minh and Haiphong'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-13: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "patexpress.com.au": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Sea freight FCL/LCL forwarding; dedicated AU/Vietnam trade lane, shipping goods and cargo between Australia and Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-13: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "alps-logistics.com": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'ASEAN supply network focused on Vietnam and Thailand; own ocean freight center in Ho Chi Minh City; cross-border trucking South China-Hanoi; land, ocean, air'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-13: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "bursped.de": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Weekly import consolidated containers from Calcutta, Shanghai, Hong Kong, Ho Chi Minh or Kaohsiung to Hamburg; sea FCL/LCL import/export, ATLAS customs clearance'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-13: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "ovrsea.com": {
+  "score": 40,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'OvrConsol: own team in Ho Chi Minh City (9 staff since 2020); LCL consolidation HCMC to Le Havre twice monthly via Singapore; FCL, buyer consolidation, export customs in Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-13: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "kamfreight.co.uk": {
+  "score": 60,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'UK forwarder since 1982 (Africa/Middle East specialist); Asia & Far East destinations list Vietnam (Ho Chi Minh City, Hanoi); FCL, LCL and air import/export with UK customs clearance'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-13: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "transwagonusa.com": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'NVOCC subsidiary of Wagon Group (Taiwan) founded 1991 in Walnut, California; group opened Ho Chi Minh (1994), Haiphong (1995) and Hanoi (1996) branches and Taiwan-Vietnam / Vietnam-China container routes",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-13: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}

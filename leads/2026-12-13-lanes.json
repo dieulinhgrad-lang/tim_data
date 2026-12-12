@@ -1,0 +1,232 @@
+{
+ "mengma-logistics.cn": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Ocean FCL/LCL DDP door service; Vietnam: Shenzhen/Guangzhou/Xiamen to Ho Chi Minh/Haiphong/Da Nang 5-9 days, sea/land combined, DDP to door'",
+    "url": "https://mengma-logistics.cn/ocean/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Ocean FCL/LCL DDP door service; Vietnam: Shenzhen/Guangzhou/Xiamen to Ho Chi Minh/Haiphong/Da Nang 5-9 days, sea/land combined, DDP to door'"
+ },
+ "ata-shipping.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'FCL from Haiphong/Ho Chi Minh to Los Angeles, New York, Miami, Houston, Chicago; customs clearance & door delivery in USA; US FMC/Canada CBSA licensed'",
+    "url": "https://www.ata-shipping.com/product/67-fcl-from-haiphong-ho-chi-minh-vietnam-to-los-angeles-new-york-miami-houston-chicago-usa",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'FCL from Haiphong/Ho Chi Minh to Los Angeles, New York, Miami, Houston, Chicago; customs clearance & door delivery in USA; US FMC/Canada CBSA licensed'"
+ },
+ "usl.us.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Transpacific lane both directions; Vietnam to USA from Ho Chi Minh City and Hai Phong (LCL furniture/apparel) and USA to Vietnam (cotton, wood, machinery, food)'",
+    "url": "https://www.usl.us.com/trade-lanes/transpacific-freight-forwarding/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Transpacific lane both directions; Vietnam to USA from Ho Chi Minh City and Hai Phong (LCL furniture/apparel) and USA to Vietnam (cotton, wood, machinery, food)'"
+ },
+ "uniconsol.in": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Import LCL consolidation to Nhava Sheva, Chennai, Kolkata; sea LCL services list incl. Ho Chi Minh and Haiphong'",
+    "url": "https://uniconsol.in/lcl-services/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Import LCL consolidation to Nhava Sheva, Chennai, Kolkata; sea LCL services list incl. Ho Chi Minh and Haiphong'"
+ },
+ "patexpress.com.au": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea freight FCL/LCL forwarding; dedicated AU/Vietnam trade lane, shipping goods and cargo between Australia and Vietnam'",
+    "url": "https://patexpress.com.au/freight-forwarding-company/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Sea freight FCL/LCL forwarding; dedicated AU/Vietnam trade lane, shipping goods and cargo between Australia and Vietnam'"
+ },
+ "alps-logistics.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'ASEAN supply network focused on Vietnam and Thailand; own ocean freight center in Ho Chi Minh City; cross-border trucking South China-Hanoi; land, ocean, air'",
+    "url": "https://www.alps-logistics.com/en/solution/asean/index.html",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'ASEAN supply network focused on Vietnam and Thailand; own ocean freight center in Ho Chi Minh City; cross-border trucking South China-Hanoi; land, ocean, air'"
+ },
+ "bursped.de": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Weekly import consolidated containers from Calcutta, Shanghai, Hong Kong, Ho Chi Minh or Kaohsiung to Hamburg; sea FCL/LCL import/export, ATLAS customs clearance'",
+    "url": "https://bursped.de/en/see-und-luftfracht-en/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Weekly import consolidated containers from Calcutta, Shanghai, Hong Kong, Ho Chi Minh or Kaohsiung to Hamburg; sea FCL/LCL import/export, ATLAS customs clearance'"
+ },
+ "ovrsea.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'OvrConsol: own team in Ho Chi Minh City (9 staff since 2020); LCL consolidation HCMC to Le Havre twice monthly via Singapore; FCL, buyer consolidation, export customs in Vietnam'",
+    "url": "https://www.ovrsea.com/insights/groupage-maritime-lcl",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'OvrConsol: own team in Ho Chi Minh City (9 staff since 2020); LCL consolidation HCMC to Le Havre twice monthly via Singapore; FCL, buyer consolidation, export customs in Vietnam'"
+ },
+ "kamfreight.co.uk": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'UK forwarder since 1982 (Africa/Middle East specialist); Asia & Far East destinations list Vietnam (Ho Chi Minh City, Hanoi); FCL, LCL and air import/export with UK customs clearance'",
+    "url": "https://kamfreight.co.uk/destinations",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'UK forwarder since 1982 (Africa/Middle East specialist); Asia & Far East destinations list Vietnam (Ho Chi Minh City, Hanoi); FCL, LCL and air import/export with UK customs clearance'"
+ },
+ "transwagonusa.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'NVOCC subsidiary of Wagon Group (Taiwan) founded 1991 in Walnut, California; group opened Ho Chi Minh (1994), Haiphong (1995) and Hanoi (1996) branches and Taiwan-Vietnam / Vietnam-China container routes (2014)'",
+    "url": "https://transwagonusa.com/about-us/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'NVOCC subsidiary of Wagon Group (Taiwan) founded 1991 in Walnut, California; group opened Ho Chi Minh (1994), Haiphong (1995) and Hanoi (1996) branches and Taiwan-Vietnam / Vietnam-China container routes"
+ }
+}
