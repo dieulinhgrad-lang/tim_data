@@ -1,0 +1,80 @@
+{
+ "interglobo.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Italian family-owned forwarder; own offices Interglobo Vietnam Co. Ltd in Ho Chi Minh City (Me Linh Point) and Hanoi branch'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-14: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "eglobe-cargo.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Forwarder & customs agent 'desde y hasta Haiphong' and Ho Chi Minh; agency network covers Da Nang, Haiphong, Hanoi, HCM, Qui Nhon, Vung Tau'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-14: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "amcargo.es": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'LCL routes VLC/BCN to Ho Chi Minh direct 26 days weekly and Hai Phong via Singapore 30 days weekly'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-14: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "suus.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Asean box LCL import from Vietnam and SE Asia via Singapore hub, deconsolidation in own warehouse, port Gdansk'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-14: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "ifforwarding.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'FCL/LCL exports to Vietnam with regular shipments to Ho Chi Minh, Hai Phong, Da Nang'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-14: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "fineship.cz": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'FCL ocean freight from Asia incl. Vietnam to Czech Republic, pickup at shipper, import customs clearance, delivery to consignee'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-14: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}

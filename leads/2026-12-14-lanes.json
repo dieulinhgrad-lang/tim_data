@@ -1,0 +1,140 @@
+{
+ "interglobo.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Italian family-owned forwarder; own offices Interglobo Vietnam Co. Ltd in Ho Chi Minh City (Me Linh Point) and Hanoi branch'",
+    "url": "https://www.interglobo.com/global-network/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Italian family-owned forwarder; own offices Interglobo Vietnam Co. Ltd in Ho Chi Minh City (Me Linh Point) and Hanoi branch'"
+ },
+ "eglobe-cargo.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Forwarder & customs agent 'desde y hasta Haiphong' and Ho Chi Minh; agency network covers Da Nang, Haiphong, Hanoi, HCM, Qui Nhon, Vung Tau'",
+    "url": "https://eglobe-cargo.com/location/transitarios-y-agentes-de-aduanas-haiphong/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Forwarder & customs agent 'desde y hasta Haiphong' and Ho Chi Minh; agency network covers Da Nang, Haiphong, Hanoi, HCM, Qui Nhon, Vung Tau'"
+ },
+ "amcargo.es": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'LCL routes VLC/BCN to Ho Chi Minh direct 26 days weekly and Hai Phong via Singapore 30 days weekly'",
+    "url": "https://www.amcargo.es/transporte-maritimo/grupaje-maritimo/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'LCL routes VLC/BCN to Ho Chi Minh direct 26 days weekly and Hai Phong via Singapore 30 days weekly'"
+ },
+ "suus.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Asean box LCL import from Vietnam and SE Asia via Singapore hub, deconsolidation in own warehouse, port Gdansk'",
+    "url": "https://suus.com/en/our-solutions/forwarding-and-logistics/sea-freight/lcl-service-from-south-east-asia",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Asean box LCL import from Vietnam and SE Asia via Singapore hub, deconsolidation in own warehouse, port Gdansk'"
+ },
+ "ifforwarding.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'FCL/LCL exports to Vietnam with regular shipments to Ho Chi Minh, Hai Phong, Da Nang'",
+    "url": "https://ifforwarding.com/reliable-and-efficient-fcl-lcl-shipping-to-vietnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'FCL/LCL exports to Vietnam with regular shipments to Ho Chi Minh, Hai Phong, Da Nang'"
+ },
+ "fineship.cz": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'FCL ocean freight from Asia incl. Vietnam to Czech Republic, pickup at shipper, import customs clearance, delivery to consignee'",
+    "url": "https://fineship.cz/oblasti-prepravy/preprava-zasilek-po-svete/preprava-s-fineship-ocean-freight-fcl/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'FCL ocean freight from Asia incl. Vietnam to Czech Republic, pickup at shipper, import customs clearance, delivery to consignee'"
+ }
+}
