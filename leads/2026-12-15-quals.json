@@ -1,0 +1,110 @@
+{
+ "gravitaslogistics.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'FMC-licensed NVOCC with in-house customs broker; inbound lane Ho Chi Minh to Norfolk 32-36 days; origin gateway Ho Chi Minh City (Cai Mep)'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-15: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "glatlogistics.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'FMC NVOCC #4159N/F; weekly Ho Chi Minh / Haiphong to Tacoma/Seattle ocean express 16-19 days'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-15: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "avexim.com.au": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Shipping agent for air/sea cargo from Australia to Vietnam and vice versa; FCL and LCL consolidation import & export, customs brokerage'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-15: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "focusshipping.com.au": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Import from Asia to Australia incl. Vietnam; sea freight FCL/LCL from ports incl. Ho Chi Minh City to Melbourne/Sydney/Brisbane'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-15: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "fukuyama-gs.com": {
+  "score": 60,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Forwarding Japan <-> China/Korea/Vietnam/Thailand/Singapore: import & export ocean and air freight; Asia consolidation services'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-15: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "daiichikoun-tokyo.com": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Vietnam office (Da Nang) since 2008; forwarding for customers importing and exporting with Vietnam (Da Nang, Hanoi, Ho Chi Minh) linking Vietnam with Japan, China, ASEAN'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-15: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "mol-logistics-group.com": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Japanese international forwarder (JIFFA, IATA); Ho Chi Minh rep office and Vietnam subsidiary since 2005; 2025 investment in Vietnam cold storage operator TPL'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-15: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "badshahlogistics.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'India <-> South-East Asia both directions; FCL/LCL/air from Nhava Sheva to Ho Chi Minh (Cat Lai), Cai Mep, Hai Phong; SEA imports into Nhava Sheva with in-house CHA'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-15: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}

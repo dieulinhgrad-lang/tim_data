@@ -1,0 +1,186 @@
+{
+ "gravitaslogistics.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'FMC-licensed NVOCC with in-house customs broker; inbound lane Ho Chi Minh to Norfolk 32-36 days; origin gateway Ho Chi Minh City (Cai Mep)'",
+    "url": "https://www.gravitaslogistics.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'FMC-licensed NVOCC with in-house customs broker; inbound lane Ho Chi Minh to Norfolk 32-36 days; origin gateway Ho Chi Minh City (Cai Mep)'"
+ },
+ "glatlogistics.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'FMC NVOCC #4159N/F; weekly Ho Chi Minh / Haiphong to Tacoma/Seattle ocean express 16-19 days'",
+    "url": "https://www.glatlogistics.com/schedule/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'FMC NVOCC #4159N/F; weekly Ho Chi Minh / Haiphong to Tacoma/Seattle ocean express 16-19 days'"
+ },
+ "avexim.com.au": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Shipping agent for air/sea cargo from Australia to Vietnam and vice versa; FCL and LCL consolidation import & export, customs brokerage'",
+    "url": "https://avexim.com.au/about/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Shipping agent for air/sea cargo from Australia to Vietnam and vice versa; FCL and LCL consolidation import & export, customs brokerage'"
+ },
+ "focusshipping.com.au": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Import from Asia to Australia incl. Vietnam; sea freight FCL/LCL from ports incl. Ho Chi Minh City to Melbourne/Sydney/Brisbane'",
+    "url": "https://focusshipping.com.au/focus-shipping-blog/shipping-from-asia-to-australia-focus-shipping/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Import from Asia to Australia incl. Vietnam; sea freight FCL/LCL from ports incl. Ho Chi Minh City to Melbourne/Sydney/Brisbane'"
+ },
+ "fukuyama-gs.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Forwarding Japan <-> China/Korea/Vietnam/Thailand/Singapore: import & export ocean and air freight; Asia consolidation services'",
+    "url": "http://www.fukuyama-gs.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Forwarding Japan <-> China/Korea/Vietnam/Thailand/Singapore: import & export ocean and air freight; Asia consolidation services'"
+ },
+ "daiichikoun-tokyo.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Vietnam office (Da Nang) since 2008; forwarding for customers importing and exporting with Vietnam (Da Nang, Hanoi, Ho Chi Minh) linking Vietnam with Japan, China, ASEAN'",
+    "url": "https://www.daiichikoun-tokyo.com/vietnam.html",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Vietnam office (Da Nang) since 2008; forwarding for customers importing and exporting with Vietnam (Da Nang, Hanoi, Ho Chi Minh) linking Vietnam with Japan, China, ASEAN'"
+ },
+ "mol-logistics-group.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Japanese international forwarder (JIFFA, IATA); Ho Chi Minh rep office and Vietnam subsidiary since 2005; 2025 investment in Vietnam cold storage operator TPL'",
+    "url": "https://www.mol-logistics-group.com/company/outline",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Japanese international forwarder (JIFFA, IATA); Ho Chi Minh rep office and Vietnam subsidiary since 2005; 2025 investment in Vietnam cold storage operator TPL'"
+ },
+ "badshahlogistics.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'India <-> South-East Asia both directions; FCL/LCL/air from Nhava Sheva to Ho Chi Minh (Cat Lai), Cai Mep, Hai Phong; SEA imports into Nhava Sheva with in-house CHA'",
+    "url": "https://badshahlogistics.com/freight-forwarder-india-southeast-asia/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'India <-> South-East Asia both directions; FCL/LCL/air from Nhava Sheva to Ho Chi Minh (Cat Lai), Cai Mep, Hai Phong; SEA imports into Nhava Sheva with in-house CHA'"
+ }
+}
