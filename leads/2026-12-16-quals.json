@@ -1,0 +1,86 @@
+{
+ "anex.co.kr": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Korea-Vietnam import/export sea & air; directly operated Hanoi/Ho Chi Minh network; weekly LCL consolidation and FCL, door-to-door in Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-16: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "kbenl.co.kr": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Sea/air forwarder (est. 1991); Vietnam subsidiary since 2019 with offices in Ho Chi Minh City and Hai Phong'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-16: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "mytcigroup.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Hamburg forwarder (FCL/LCL, NVOCC consolidation); Vietnam offices in Hanoi, Hai Phong and Ho Chi Minh City via JV FM-TCI Global Logistics'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-16: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "drewes-group.com": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'New own branch in Ho Chi Minh City (2025); project and general cargo on both import and export side via land, air and sea'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-16: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "deltaglobal.ae": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Dubai forwarder booking FCL imports into Dubai incl. Southeast Asia origin Ho Chi Minh City (14-22 days port-to-port), customs clearance and delivery in Dubai'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-16: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "airbuzzintl.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Dubai sea freight forwarder FCL/LCL into Jebel Ali; origin ports served include Ho Chi Minh; Southeast Asia -> UAE trade lane'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-16: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}

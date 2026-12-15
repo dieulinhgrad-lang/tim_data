@@ -1,0 +1,140 @@
+{
+ "anex.co.kr": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Korea-Vietnam import/export sea & air; directly operated Hanoi/Ho Chi Minh network; weekly LCL consolidation and FCL, door-to-door in Vietnam'",
+    "url": "http://eng.anex.co.kr/sub05/_view.html?Ncode=b4&number=494&page=1",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Korea-Vietnam import/export sea & air; directly operated Hanoi/Ho Chi Minh network; weekly LCL consolidation and FCL, door-to-door in Vietnam'"
+ },
+ "kbenl.co.kr": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea/air forwarder (est. 1991); Vietnam subsidiary since 2019 with offices in Ho Chi Minh City and Hai Phong'",
+    "url": "http://www.kbenl.co.kr/kr/sub/company/greeting.asp",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Sea/air forwarder (est. 1991); Vietnam subsidiary since 2019 with offices in Ho Chi Minh City and Hai Phong'"
+ },
+ "mytcigroup.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Hamburg forwarder (FCL/LCL, NVOCC consolidation); Vietnam offices in Hanoi, Hai Phong and Ho Chi Minh City via JV FM-TCI Global Logistics'",
+    "url": "https://www.mytcigroup.com/en/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Hamburg forwarder (FCL/LCL, NVOCC consolidation); Vietnam offices in Hanoi, Hai Phong and Ho Chi Minh City via JV FM-TCI Global Logistics'"
+ },
+ "drewes-group.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'New own branch in Ho Chi Minh City (2025); project and general cargo on both import and export side via land, air and sea'",
+    "url": "https://drewes-group.com/news/bremen-based-logistics-service-provider-establishes-new-branch-in-vietnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'New own branch in Ho Chi Minh City (2025); project and general cargo on both import and export side via land, air and sea'"
+ },
+ "deltaglobal.ae": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Dubai forwarder booking FCL imports into Dubai incl. Southeast Asia origin Ho Chi Minh City (14-22 days port-to-port), customs clearance and delivery in Dubai'",
+    "url": "https://deltaglobal.ae/container-shipping-dubai/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Dubai forwarder booking FCL imports into Dubai incl. Southeast Asia origin Ho Chi Minh City (14-22 days port-to-port), customs clearance and delivery in Dubai'"
+ },
+ "airbuzzintl.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Dubai sea freight forwarder FCL/LCL into Jebel Ali; origin ports served include Ho Chi Minh; Southeast Asia -> UAE trade lane'",
+    "url": "https://airbuzzintl.com/services/sea-freight",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Dubai sea freight forwarder FCL/LCL into Jebel Ali; origin ports served include Ho Chi Minh; Southeast Asia -> UAE trade lane'"
+ }
+}
