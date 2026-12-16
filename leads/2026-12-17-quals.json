@@ -1,0 +1,283 @@
+{
+ "goodfreight-th.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Sailing schedule BKK/LCB to Ho Chi Minh (3 days, direct) and Hai Phong (5 days); sea/air forwarder and licensed customs broker'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "sonic.co.th": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Cross border truck services from-to Thailand and CLMVC incl. Vietnam; sea/air freight, customs clearance'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "tccs.co.th": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'CLMV cross-border trucking network spanning Thailand, Cambodia, Laos, Vietnam etc.; freight forwarding and customs brokerage'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "bkkterminal.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: '40+ years cross-border and in-transit trucking specialist for CLMV countries (incl. Vietnam) and South China; customs clearance in Thailand and CLMV'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "tcl.co.th": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'NVOCC; weekly LCL schedule Laem Chabang to Haiphong, Vietnam (Oct 2026)'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "globaldeliveryconcept.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Export and import from/to China, South Korea, Vietnam, Hong Kong, Malaysia; sea/air/road, customs formalities'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "hb-international.com": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Marseille HQ sea/air forwarder; own HBI Vietnam branch in Ho Chi Minh City'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "pil.com.my": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Port Klang consolidator; Vietnam offices Prestige International Logistics in Ho Chi Minh City and Hai Phong'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "jasindo.net": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Jakarta forwarder since 1997; handles shipments to/from Vietnam and other SE Asia via long-term agents; DDU/DDP inquiries welcome'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "ncsline.net": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Jakarta HQ forwarder with overseas branches in Ho Chi Minh City and Hanoi, Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "diamond-international.com.sg": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Singapore NVOCC/consolidator since 1989; own overseas offices Diamond International Consolidators Co Ltd in Haiphong, Hanoi and Ho Chi Minh City'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "muskan-group.com": {
+  "score": 60,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Singapore NVOCC since 2010; weekly LCL groupage; network covers South East Asia ports incl. Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "adcshipping.com.sg": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Singapore HQ forwarder since 2006 (sea/air, warehousing, customs); own offices in Ho Chi Minh City and Hai Phong, Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "alltrans.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Milan forwarder/NVOCC since 1976; import services LCL from Vietnam: Ho Chi Minh; air from Ho Chi Minh and Hanoi'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "dahnay.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'AEO-certified forwarder in 35+ countries; own offices in Ho Chi Minh City and Haiphong, Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "gvseafreight.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Barcelona sea/air forwarder specialised in origin/destination China, India, Bangladesh, Vietnam, Indonesia; agents in Haiphong and Ho Chi Minh'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "gcsspain.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Valencia HQ forwarder (sea, air, rail, trucking); own office in Ho Chi Minh City, Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "lamaignere.com": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Global forwarder since 1908 with presence in Vietnam among key countries; FCL/LCL, air, customs'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "alonsoforwarding.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Alonso Group branch Alonso Forwarding Vietnam in Ho Chi Minh City: international transport, customs, warehousing'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "nowports.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Digital freight forwarder (offices Mexico and Chile); FCL/LCL import specialisation incl. Southeast Asia (Vietnam) to Mexico/LatAm; customs brokerage'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "gbsfreight.co.uk": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Vietnam: LCL and FCL shipping services, scheduled airfreight to/from the UK; representative office in Da Nang, Hanoi, Ho Chi Minh'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-17: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}

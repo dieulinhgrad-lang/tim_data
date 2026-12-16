@@ -1,0 +1,485 @@
+{
+ "goodfreight-th.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sailing schedule BKK/LCB to Ho Chi Minh (3 days, direct) and Hai Phong (5 days); sea/air forwarder and licensed customs broker'",
+    "url": "https://www.goodfreight-th.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Sailing schedule BKK/LCB to Ho Chi Minh (3 days, direct) and Hai Phong (5 days); sea/air forwarder and licensed customs broker'"
+ },
+ "sonic.co.th": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Cross border truck services from-to Thailand and CLMVC incl. Vietnam; sea/air freight, customs clearance'",
+    "url": "https://sonic.co.th/trasport/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Cross border truck services from-to Thailand and CLMVC incl. Vietnam; sea/air freight, customs clearance'"
+ },
+ "tccs.co.th": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'CLMV cross-border trucking network spanning Thailand, Cambodia, Laos, Vietnam etc.; freight forwarding and customs brokerage'",
+    "url": "https://tccs.co.th/clmv-cross-border/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'CLMV cross-border trucking network spanning Thailand, Cambodia, Laos, Vietnam etc.; freight forwarding and customs brokerage'"
+ },
+ "bkkterminal.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: '40+ years cross-border and in-transit trucking specialist for CLMV countries (incl. Vietnam) and South China; customs clearance in Thailand and CLMV'",
+    "url": "https://www.bkkterminal.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: '40+ years cross-border and in-transit trucking specialist for CLMV countries (incl. Vietnam) and South China; customs clearance in Thailand and CLMV'"
+ },
+ "tcl.co.th": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'NVOCC; weekly LCL schedule Laem Chabang to Haiphong, Vietnam (Oct 2026)'",
+    "url": "https://tcl.co.th/wp-content/uploads/2023/09/LCL-Schedule_HAIPHONG-OCTOBER-2026.pdf",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'NVOCC; weekly LCL schedule Laem Chabang to Haiphong, Vietnam (Oct 2026)'"
+ },
+ "globaldeliveryconcept.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Export and import from/to China, South Korea, Vietnam, Hong Kong, Malaysia; sea/air/road, customs formalities'",
+    "url": "https://www.globaldeliveryconcept.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Export and import from/to China, South Korea, Vietnam, Hong Kong, Malaysia; sea/air/road, customs formalities'"
+ },
+ "hb-international.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Marseille HQ sea/air forwarder; own HBI Vietnam branch in Ho Chi Minh City'",
+    "url": "https://hb-international.com/en/agency-and-teams/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Marseille HQ sea/air forwarder; own HBI Vietnam branch in Ho Chi Minh City'"
+ },
+ "pil.com.my": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Port Klang consolidator; Vietnam offices Prestige International Logistics in Ho Chi Minh City and Hai Phong'",
+    "url": "http://www.pil.com.my/contact.htm",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Port Klang consolidator; Vietnam offices Prestige International Logistics in Ho Chi Minh City and Hai Phong'"
+ },
+ "jasindo.net": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Jakarta forwarder since 1997; handles shipments to/from Vietnam and other SE Asia via long-term agents; DDU/DDP inquiries welcome'",
+    "url": "https://www.jasindo.net/company/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Jakarta forwarder since 1997; handles shipments to/from Vietnam and other SE Asia via long-term agents; DDU/DDP inquiries welcome'"
+ },
+ "ncsline.net": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Jakarta HQ forwarder with overseas branches in Ho Chi Minh City and Hanoi, Vietnam'",
+    "url": "https://ncsline.net/headquarters-and-indonesia-branch-offices/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Jakarta HQ forwarder with overseas branches in Ho Chi Minh City and Hanoi, Vietnam'"
+ },
+ "diamond-international.com.sg": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Singapore NVOCC/consolidator since 1989; own overseas offices Diamond International Consolidators Co Ltd in Haiphong, Hanoi and Ho Chi Minh City'",
+    "url": "https://www.diamond-international.com.sg/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Singapore NVOCC/consolidator since 1989; own overseas offices Diamond International Consolidators Co Ltd in Haiphong, Hanoi and Ho Chi Minh City'"
+ },
+ "muskan-group.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Singapore NVOCC since 2010; weekly LCL groupage; network covers South East Asia ports incl. Vietnam'",
+    "url": "https://www.muskan-group.com/companies/shipping-pte",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Singapore NVOCC since 2010; weekly LCL groupage; network covers South East Asia ports incl. Vietnam'"
+ },
+ "adcshipping.com.sg": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Singapore HQ forwarder since 2006 (sea/air, warehousing, customs); own offices in Ho Chi Minh City and Hai Phong, Vietnam'",
+    "url": "https://adcshipping.com.sg/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Singapore HQ forwarder since 2006 (sea/air, warehousing, customs); own offices in Ho Chi Minh City and Hai Phong, Vietnam'"
+ },
+ "alltrans.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Milan forwarder/NVOCC since 1976; import services LCL from Vietnam: Ho Chi Minh; air from Ho Chi Minh and Hanoi'",
+    "url": "https://alltrans.com/images/Alltrans/Files/ALLTRANS_company_eng.pdf",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Milan forwarder/NVOCC since 1976; import services LCL from Vietnam: Ho Chi Minh; air from Ho Chi Minh and Hanoi'"
+ },
+ "dahnay.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'AEO-certified forwarder in 35+ countries; own offices in Ho Chi Minh City and Haiphong, Vietnam'",
+    "url": "https://www.dahnay.com/contact",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'AEO-certified forwarder in 35+ countries; own offices in Ho Chi Minh City and Haiphong, Vietnam'"
+ },
+ "gvseafreight.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Barcelona sea/air forwarder specialised in origin/destination China, India, Bangladesh, Vietnam, Indonesia; agents in Haiphong and Ho Chi Minh'",
+    "url": "https://www.gvseafreight.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Barcelona sea/air forwarder specialised in origin/destination China, India, Bangladesh, Vietnam, Indonesia; agents in Haiphong and Ho Chi Minh'"
+ },
+ "gcsspain.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Valencia HQ forwarder (sea, air, rail, trucking); own office in Ho Chi Minh City, Vietnam'",
+    "url": "https://gcsspain.com/es/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Valencia HQ forwarder (sea, air, rail, trucking); own office in Ho Chi Minh City, Vietnam'"
+ },
+ "lamaignere.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Global forwarder since 1908 with presence in Vietnam among key countries; FCL/LCL, air, customs'",
+    "url": "https://lamaignere.com/es/worldwide/download_dossier_es/spain",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Global forwarder since 1908 with presence in Vietnam among key countries; FCL/LCL, air, customs'"
+ },
+ "alonsoforwarding.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Alonso Group branch Alonso Forwarding Vietnam in Ho Chi Minh City: international transport, customs, warehousing'",
+    "url": "https://alonsoforwarding.com/en/sede/vietnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Alonso Group branch Alonso Forwarding Vietnam in Ho Chi Minh City: international transport, customs, warehousing'"
+ },
+ "nowports.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Digital freight forwarder (offices Mexico and Chile); FCL/LCL import specialisation incl. Southeast Asia (Vietnam) to Mexico/LatAm; customs brokerage'",
+    "url": "https://nowports.com/es",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Digital freight forwarder (offices Mexico and Chile); FCL/LCL import specialisation incl. Southeast Asia (Vietnam) to Mexico/LatAm; customs brokerage'"
+ },
+ "gbsfreight.co.uk": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Vietnam: LCL and FCL shipping services, scheduled airfreight to/from the UK; representative office in Da Nang, Hanoi, Ho Chi Minh'",
+    "url": "https://www.gbsfreight.co.uk/regions",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Vietnam: LCL and FCL shipping services, scheduled airfreight to/from the UK; representative office in Da Nang, Hanoi, Ho Chi Minh'"
+ }
+}
