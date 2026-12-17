@@ -1,0 +1,259 @@
+{
+ "kornet.com.ph": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Forwarder since 2000; 'Explore our branches across the Philippines and Vietnam'; air/ocean FCL/LCL, customs brokerage'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "starline.com.tw": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Own branches in Ho Chi Minh City and Hanoi since 2005 (sea/air import-export); tri-angular trade ex China/Vietnam/Cambodia'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "pacificstargroup.com.tw": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Sea/air forwarder since 1977; affiliate Star Concord (Viet Nam) Ltd. in Haiphong, Ho Chi Minh City, Hanoi, Binh Duong'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "win-logi.jp": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'NVOCC with LCL consolidation service network incl. Vietnam (Ho Chi Minh & Hanoi) to Japan; buyer's consolidation'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "omori-kaisoten.jp": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Kobe-based forwarder/customs broker; overseas subsidiary Omori Kaisoten Vietnam Co., Ltd. in Ho Chi Minh City and Hanoi branch'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "netfoskorea.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'FCL/LCL/air forwarder; global network hub Vietnam (Ho Chi Minh, Hanoi, Da Nang); local partner matching in Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "mcexpress.co.kr": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Network page lists own Vietnam branches in Ho Chi Minh City and Hanoi with marketing and CS teams'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "houngls.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'FCL/LCL/OOG sea forwarder; Vietnam office in Hanoi (Detech Tower 2, Cau Giay)'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "asiaticship.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'FCL and LCL shipments from Bangkok and Laem Chabang to destinations such as Haiphong, Ho Chi Minh'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "multi-lintas.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Two-way weekly export/import LCL consolidation boxes incl. Ho Chi Minh from Jakarta/Surabaya'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "gf-lines.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Sea cargo FCL/LCL from Indonesia to ASEAN ports incl. Vietnam (Ho Chi Minh, Hai Phong) – textiles, furniture'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "thaisonusa.com": {
+  "score": 60,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Houston-based logistics: express cargo, air freight, ocean containers and customs clearance support bridging Houston and Vietnam (Vietnam - US cargo route)'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "mssline.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Dubai-HQ NVOCC/forwarder operating own containers; Far East destinations incl. Haiphong and Ho Chi Minh'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "imadxb.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Dubai HQ (JAFZA); IMA offices incl. Vietnam – Ho Chi Minh City'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "alfurqanshipping.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Guide on shipping from Vietnam (Ho Chi Minh, Hai Phong) to GCC – FCL/LCL/air, consolidation HCMC to Jebel Ali'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "arcfreights.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Customs broker coverage incl. Vietnam To Australia; forwarder since 2006'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "elinlogistics.com.tr": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy thấp). Bằng chứng: Website: 'Strong Far East Corridor Network: direct agent relationships in China, Korea, Vietnam and Malaysia; main corridors Far East (China, Korea, Vietnam, Malaysia); licensed customs brokerage'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "tanmergroup.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Sea freight import/export FCL/LCL; main lines Far East: China, South Korea, Vietnam, Japan'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "swiwwl.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Lahore head office; branch office Vietnam at Ngo Quyen Dist, Hai Phong City; ocean freight import, export and cross-trade'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-18: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}
