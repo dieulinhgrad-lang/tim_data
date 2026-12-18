@@ -1,0 +1,416 @@
+{
+ "hmgl.de": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Far East service incl. Vietnam: transit approx. 40 days Hai Phong / 36 days Ho Chi Minh from Hamburg; shipments to or from Far East'",
+    "url": "https://www.hmgl.de/europa-fernost",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Far East service incl. Vietnam: transit approx. 40 days Hai Phong / 36 days Ho Chi Minh from Hamburg; shipments to or from Far East'"
+ },
+ "silkarabia.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Main sea lanes: Port Klang, Ho Chi Minh, Kaohsiung, Busan to Jeddah/Dammam 18-28 days; FCL/LCL'",
+    "url": "https://silkarabia.com/en/services/sea-freight/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Main sea lanes: Port Klang, Ho Chi Minh, Kaohsiung, Busan to Jeddah/Dammam 18-28 days; FCL/LCL'"
+ },
+ "paceforwarding.pl": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'International forwarding routes South & East Asia: China, Vietnam, India, Turkey; ocean transport'",
+    "url": "https://paceforwarding.pl/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'International forwarding routes South & East Asia: China, Vietnam, India, Turkey; ocean transport'"
+ },
+ "365freight.co.uk": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Dedicated Vietnam to UK route page: FCL/LCL from Cai Mep, Cat Lai, Haiphong to Felixstowe/Southampton; origin agents in south and north Vietnam; UKVFTA origin docs'",
+    "url": "https://www.365freight.co.uk/routes/vietnam-to-uk/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Dedicated Vietnam to UK route page: FCL/LCL from Cai Mep, Cat Lai, Haiphong to Felixstowe/Southampton; origin agents in south and north Vietnam; UKVFTA origin docs'"
+ },
+ "liquidglobalgroup.co.uk": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Asia to UK ocean freight incl. Vietnam (Ho Chi Minh origin hub); FCL/LCL/reefer; UK exports to Asia quoted'",
+    "url": "https://liquidglobalgroup.co.uk/sea-freight-uk-asia",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Asia to UK ocean freight incl. Vietnam (Ho Chi Minh origin hub); FCL/LCL/reefer; UK exports to Asia quoted'"
+ },
+ "navigator-intl.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Shipping guide: shipping to Vietnam (Ho Chi Minh, Hanoi, Haiphong) LCL & FCL; sea, air and road freight'",
+    "url": "https://navigator-intl.com/shipping-tips/f/shipping-to-vietnam-ho-chi-minh-hanoi-haiphong-lcl-fcl",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Shipping guide: shipping to Vietnam (Ho Chi Minh, Hanoi, Haiphong) LCL & FCL; sea, air and road freight'"
+ },
+ "mayan.co.il": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Israeli forwarder est. 1977; global agent network Asia: China, India, Thailand, Vietnam, Japan, South Korea; FCL/LCL, customs'",
+    "url": "https://mayan.co.il/en/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Israeli forwarder est. 1977; global agent network Asia: China, India, Thailand, Vietnam, Japan, South Korea; FCL/LCL, customs'"
+ },
+ "daromfreight.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Network lanes: Far East - China, Vietnam, India; ocean FCL/LCL from Ashdod; customs brokerage'",
+    "url": "https://www.daromfreight.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Network lanes: Far East - China, Vietnam, India; ocean FCL/LCL from Ashdod; customs brokerage'"
+ },
+ "wedogls.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'FMC NVOCC ocean forwarding: FCL/LCL, shipments from Korea, China and Vietnam; LA/Long Beach'",
+    "url": "https://wedogls.com/en",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'FMC NVOCC ocean forwarding: FCL/LCL, shipments from Korea, China and Vietnam; LA/Long Beach'"
+ },
+ "integrity-forwarding.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'FCL reefer & dry from China & Vietnam (Ho Chi Minh, Hai Phong, Da Nang) to US/Canada/Mexico; HQ Diamond Bar CA'",
+    "url": "https://integrity-forwarding.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'FCL reefer & dry from China & Vietnam (Ho Chi Minh, Hai Phong, Da Nang) to US/Canada/Mexico; HQ Diamond Bar CA'"
+ },
+ "maplexglobal.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Vietnam - Canada cargo & fulfillment: pickup/consolidation in Vietnam, customs clearance and air/sea to Canada; Mississauga ON warehouse'",
+    "url": "https://maplexglobal.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Vietnam - Canada cargo & fulfillment: pickup/consolidation in Vietnam, customs clearance and air/sea to Canada; Mississauga ON warehouse'"
+ },
+ "nvlogistics.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Lotus Line: weekly direct LCL service from Asia incl. Vietnam to Geneva CFS'",
+    "url": "https://www.nvlogistics.com/services/lotus-line/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Lotus Line: weekly direct LCL service from Asia incl. Vietnam to Geneva CFS'"
+ },
+ "mcltransindo.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'NVOCC with direct LCL consolidation import and export to/from Ho Chi Minh'",
+    "url": "https://www.mcltransindo.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'NVOCC with direct LCL consolidation import and export to/from Ho Chi Minh'"
+ },
+ "passojp.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Air/sea logistics with customs for markets incl. Vietnam; imports Vietnamese products; supports Japanese companies entering Vietnam'",
+    "url": "https://www.passojp.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Air/sea logistics with customs for markets incl. Vietnam; imports Vietnamese products; supports Japanese companies entering Vietnam'"
+ },
+ "katfusion.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Import trade lanes into South Africa incl. Vietnam; sea FCL/LCL into Durban/Cape Town; SARS-registered'",
+    "url": "https://katfusion.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Import trade lanes into South Africa incl. Vietnam; sea FCL/LCL into Durban/Cape Town; SARS-registered'"
+ },
+ "firstafricalogistic.co.za": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Asia to South Africa freight: ships from all major Asian origins incl. Vietnam; in-house SARS clearance'",
+    "url": "https://firstafricalogistic.co.za/freight-routes/asia-to-south-africa",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Asia to South Africa freight: ships from all major Asian origins incl. Vietnam; in-house SARS clearance'"
+ },
+ "atgsealandair.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Philippine forwarder/brokerage; facilitates flow of goods from Thailand, Vietnam, India, Malaysia, China and Philippines; LCL/FCL, customs'",
+    "url": "https://ms.atgsealandair.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Philippine forwarder/brokerage; facilitates flow of goods from Thailand, Vietnam, India, Malaysia, China and Philippines; LCL/FCL, customs'"
+ },
+ "pukalogistics.co": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea freight FCL/LCL lanes incl. Vietnam: Ho Chi Minh City, Hanoi; door-to-door and customs'",
+    "url": "https://www.pukalogistics.co/sea-freight/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Sea freight FCL/LCL lanes incl. Vietnam: Ho Chi Minh City, Hanoi; door-to-door and customs'"
+ }
+}

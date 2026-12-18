@@ -1,0 +1,229 @@
+{
+ "hmgl.de": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Far East service incl. Vietnam: transit approx. 40 days Hai Phong / 36 days Ho Chi Minh from Hamburg; shipments to or from Far East'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "silkarabia.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Main sea lanes: Port Klang, Ho Chi Minh, Kaohsiung, Busan to Jeddah/Dammam 18-28 days; FCL/LCL'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "paceforwarding.pl": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'International forwarding routes South & East Asia: China, Vietnam, India, Turkey; ocean transport'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "365freight.co.uk": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Dedicated Vietnam to UK route page: FCL/LCL from Cai Mep, Cat Lai, Haiphong to Felixstowe/Southampton; origin agents in south and north Vietnam; UKVFTA origin docs'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "liquidglobalgroup.co.uk": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Asia to UK ocean freight incl. Vietnam (Ho Chi Minh origin hub); FCL/LCL/reefer; UK exports to Asia quoted'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "navigator-intl.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Shipping guide: shipping to Vietnam (Ho Chi Minh, Hanoi, Haiphong) LCL & FCL; sea, air and road freight'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "mayan.co.il": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Israeli forwarder est. 1977; global agent network Asia: China, India, Thailand, Vietnam, Japan, South Korea; FCL/LCL, customs'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "daromfreight.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Network lanes: Far East - China, Vietnam, India; ocean FCL/LCL from Ashdod; customs brokerage'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "wedogls.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'FMC NVOCC ocean forwarding: FCL/LCL, shipments from Korea, China and Vietnam; LA/Long Beach'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "integrity-forwarding.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'FCL reefer & dry from China & Vietnam (Ho Chi Minh, Hai Phong, Da Nang) to US/Canada/Mexico; HQ Diamond Bar CA'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "maplexglobal.com": {
+  "score": 40,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Vietnam - Canada cargo & fulfillment: pickup/consolidation in Vietnam, customs clearance and air/sea to Canada; Mississauga ON warehouse'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "nvlogistics.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Lotus Line: weekly direct LCL service from Asia incl. Vietnam to Geneva CFS'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "mcltransindo.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'NVOCC with direct LCL consolidation import and export to/from Ho Chi Minh'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "passojp.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Air/sea logistics with customs for markets incl. Vietnam; imports Vietnamese products; supports Japanese companies entering Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "katfusion.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Import trade lanes into South Africa incl. Vietnam; sea FCL/LCL into Durban/Cape Town; SARS-registered'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "firstafricalogistic.co.za": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Asia to South Africa freight: ships from all major Asian origins incl. Vietnam; in-house SARS clearance'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "atgsealandair.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Philippine forwarder/brokerage; facilitates flow of goods from Thailand, Vietnam, India, Malaysia, China and Philippines; LCL/FCL, customs'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "pukalogistics.co": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Sea freight FCL/LCL lanes incl. Vietnam: Ho Chi Minh City, Hanoi; door-to-door and customs'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-19: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}
