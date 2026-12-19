@@ -1,0 +1,350 @@
+{
+ "cslogistics.com.pe": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Export FCL tariff Callao to Asia incl. Vietnam: Haiphong and Ho Chi Minh 20ST/40HQ rates'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "clmcargo.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'International cargo agent (ACI) Colombia/US/Spain; main import/export routes incl. Asia: China, Korea, Japan, Malaysia, Singapore, Thailand, Taiwan, Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "overseasnvocc.cl": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'NVOCC LCL import service to Valparaiso via Hong Kong/Shanghai/Ningbo/Busan for cargo from all China, Taiwan, Korea, Japan, Philippines, Vietnam, Malaysia'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "kinay.com": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Turkish logistics/shipping group since 1946; own offices in China, UK, Benelux, Vietnam, Thailand, USA, Singapore; ocean, air, road transport'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "dxbfly.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'UAE-Vietnam FCL/LCL import and export: Jebel Ali/Khalifa Port to Cat Lai, Hai Phong, Da Nang'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "abafshipping.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Sea cargo rates Jebel Ali to Vietnam: Cai Mep, Qui Nhon, Haiphong, Da Nang, Cat Lai; 20ft/40ft and air cargo'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "otegroup.it": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Milan forwarder; multiple weekly consolidated air shipments to and from India, Korea, Japan, China, HK, Singapore, Taiwan, Thailand, Vietnam; FCL/LCL sea'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "sedis-logistics.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Belgian 3PL/forwarder; import/export sea-air-rail with own or exclusive network incl. Far East: Japan, Taiwan, Korea, Philippines, Vietnam, Cambodia; 8 offices in Asia'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "legendre.fr": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'French logistics group; Southeast Asia subsidiaries Legendre Sourcing, Legendre Meas and Legendre FCL in Cambodia and Vietnam; global logistics and sourcing'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "tiarez.com": {
+  "score": 50,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Streamlined shipping from Vietnam to Australia; sea/air freight Vietnam-Australia corridor; offices Melbourne and Ho Chi Minh City'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "alpi.dk": {
+  "score": 50,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'ALPI Vietnam: weekly consolidations from Vietnam; own staff in both Denmark and Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "tnkcn.com": {
+  "score": 50,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'China-Vietnam sea DDP/double-clearance door-to-door from Nansha to Hanoi, HCMC, Haiphong, Da Nang; own transit centers and delivery fleets in Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "feituxd.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Vietnam line: land 7-9 days, sea 12-15 days DDP to Hanoi/Haiphong/HCMC via local partner network'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "sangdoshipping.co.kr": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Vietnam container out/in; China-Vietnam and Vietnam-Japan/USA/EU third-country service; Vietnam partner since 2007, Vietnam finished-goods import'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "haewoo.com": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'International forwarder since 1985; Vietnam subsidiary established 2014 (Hanoi/HCMC)'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "meitetsu-worldtransport.co.jp": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Company brochure: Ho Chi Minh office 2012, local subsidiary Vietnam Meitetsu World Transport 2021; JIFFA member, IATA agent'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "logisticsmn.nl": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Sea freight FCL/LCL via Rotterdam; key routes listed include Vietnam - Rotterdam'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "newhubnvocc.com.br": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Own LCL consolidation with weekly departures from origins Shanghai, Ningbo and Ho Chi Minh to Brazil'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "seamastershipping.de": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'NVOCC with export LCL consolidation desks for Haiphong and Ho-Chi-Minh'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "neukirch.de": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Vietnam trade lane: direct sailings to all main Vietnamese ports, weekly departures to Ho Chi Minh, LCL/FCL, WCA partners in Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "tfcuk.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'UK warehousing and distribution for imports from Vietnam (Cat Lai/Haiphong via Felixstowe, Southampton, London Gateway)'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "translinergroup.com": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Offices in Kolkata, Chennai, Mundra, Nhava Sheva; Vietnam office Ho Chi Minh (Vantage Logistics Corporation, sales@trl.vn) listed in group offices'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "greenwichindia.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Sea freight FCL/LCL forwarder; branch Greenwich Maritime International Co Ltd in Ho Chi Minh City, Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "worldair.co.th": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Cross-border truck FTL/LTL between Thailand and GMS countries including Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "eastwind.co.th": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Own cross-border truck fleet between Thailand and Myanmar, Laos, Cambodia, Vietnam, Malaysia, Singapore; AEO'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "trade-trans.ru": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'International transportation: IMPORT from India, Japan, Korea, China, Vietnam; EXPORT Russia/Kazakhstan → Vietnam; ports Nakhodka, Vladivostok, Novorossiysk, St Petersburg'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "gfeng.ru": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Морские перевозки: контейнерные перевозки в/из Китай, Индию, Вьетнам, Корею; forwarder from China & SE Asia'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-20: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}
