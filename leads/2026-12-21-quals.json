@@ -1,0 +1,135 @@
+{
+ "maztrans.co.id": {
+  "score": 60,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Published FCL/LCL rate tables: Jakarta/Surabaya to Ho Chi Minh and Haiphong (export) and Ho Chi Minh/Haiphong/Cat Lai to Jakarta (import)'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-21: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "prominentfreight.com.my": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'LCL consolidator; own LCL sailing schedule Port Klang to Ho Chi Minh (Cat Lai) and Haiphong (Nov 2024 schedule)'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-21: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "europacific.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Forwarder/customs broker at Port of Koper; sea freight from China, Vietnam, India, Korea, Japan to Koper with customs and inland delivery to Czechia'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-21: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "nohhi.co.jp": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Own VN subsidiary NOHHI (Vietnam) Logistics (HCMC, Hanoi): sea/air forwarding, import/export customs, Japan-Vietnam logistics, VN-Cambodia/Laos cross-border'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-21: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "yasuda-soko.co.jp": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Subsidiary Yasuda Logistics (Vietnam) since 2009 with Hanoi, Haiphong, HCMC offices: international air/sea forwarding, customs, warehousing'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-21: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "mitsui-gl.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: '100% subsidiary MGLV (HCMC, Hanoi, Haiphong) since 2020: sea/air forwarding, customs, multimodal, bonded warehouse, IOR'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-21: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "grandarltd.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Priority lane: FCL/LCL freight shipping from Vietnam to Ukraine via European ports (Constanta, Gdansk), supplier coordination and transit'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-21: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "kanwaylogistics.com": {
+  "score": 60,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Branches offer Taiwan/Cambodia/Vietnam/Myanmar import-export FCL/LCL double-clearance; Shenzhen/Nansha to Haiphong FCL/LCL'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-21: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "universallogistics.ca": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'China Plus program: weekly scheduled ocean consolidation services from major ports in Hong Kong, China, Korea, Taiwan, Vietnam and India to North America'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-21: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "mctbl.be": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'FCL/LCL, buyer's consolidation and cross-trade import/export among Asia, Europe and North America; Southeast Asia ports served include Ho Chi Minh and Vung Tau'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-21: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}
