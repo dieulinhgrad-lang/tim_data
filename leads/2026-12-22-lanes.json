@@ -1,0 +1,278 @@
+{
+ "fercam.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Opened FERCAM Vietnam Co., Ltd. in HCMC (Nov 2026) for Air & Sea forwarding, strengthening sea and air connections between Vietnam and Europe'",
+    "url": "https://www.fercam.com/en-int/news-press/news/fercam-strengthens-its-international-air-sea-network-with-its-opening-in-vietnam--1-5464.html",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Opened FERCAM Vietnam Co., Ltd. in HCMC (Nov 2026) for Air & Sea forwarding, strengthening sea and air connections between Vietnam and Europe'"
+ },
+ "gl-uniexco.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Spanish NVOCC/consolidator in CWT Globelink network (incl. Vietnam office); niche import lanes Ho Chi Minh to Barcelona and Haiphong to Barcelona'",
+    "url": "https://www.globelink-group.com/eNewsletter%20HTML/2022/JUL/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Spanish NVOCC/consolidator in CWT Globelink network (incl. Vietnam office); niche import lanes Ho Chi Minh to Barcelona and Haiphong to Barcelona'"
+ },
+ "transport-morski.pl": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'FCL/LCL import & export sea freight with own AEO customs agency; published FCL transit times Ho Chi Minh (Vietnam) to Gdansk 35-45 days'",
+    "url": "https://transport-morski.pl/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'FCL/LCL import & export sea freight with own AEO customs agency; published FCL transit times Ho Chi Minh (Vietnam) to Gdansk 35-45 days'"
+ },
+ "navoshipping.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Ships weekly from Dubai/UAE to Vietnam by sea (Jebel Ali to Cat Lai/Cai Mep/Hai Phong) and air, customs at both ends, door to door'",
+    "url": "https://navoshipping.com/routes/dubai-to-vietnam",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Ships weekly from Dubai/UAE to Vietnam by sea (Jebel Ali to Cat Lai/Cai Mep/Hai Phong) and air, customs at both ends, door to door'"
+ },
+ "homesafeshipping.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea and air shipping from Saudi Arabia to Hanoi/Ho Chi Minh incl. commercial goods FCL/LCL, customs clearance at Haiphong; states import and export'",
+    "url": "https://www.homesafeshipping.com/shipping-to/vietnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Sea and air shipping from Saudi Arabia to Hanoi/Ho Chi Minh incl. commercial goods FCL/LCL, customs clearance at Haiphong; states import and export'"
+ },
+ "qualityaccessgloballogistics.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Service page: LCL shipping to Vietnam (Haiphong/Ho Chi Minh) with own LCL consolidation, customs brokerage, cross-border transport'",
+    "url": "https://qualityaccessgloballogistics.com/th/%e0%b8%9a%e0%b8%a3%e0%b8%b4%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b8%82%e0%b8%99%e0%b8%aa%e0%b9%88%e0%b8%87%e0%b8%aa%e0%b8%b4%e0%b8%99%e0%b8%84%e0%b9%89%e0%b8%b2%e0%b9%84%e0%b8%9b%e0%b9%80%e0%b8%a7%e0%b8%b5/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Service page: LCL shipping to Vietnam (Haiphong/Ho Chi Minh) with own LCL consolidation, customs brokerage, cross-border transport'"
+ },
+ "suzuyo.co.th": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'AEO forwarder; cross-border logistics with proven expertise in Thailand-Vietnam routes, plus air/sea import & export'",
+    "url": "https://suzuyo.co.th/business/forwarding/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'AEO forwarder; cross-border logistics with proven expertise in Thailand-Vietnam routes, plus air/sea import & export'"
+ },
+ "efl.global": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sri Lanka-headquartered forwarder with owned offices and facilities in Vietnam among Southeast Asian countries'",
+    "url": "https://www.efl.global/company/global-reach",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Sri Lanka-headquartered forwarder with owned offices and facilities in Vietnam among Southeast Asian countries'"
+ },
+ "shypwell.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Ocean FCL/LCL from Ho Chi Minh (Cat Lai), Haiphong and Cai Mep to USA plus air; import and export both directions, US customs; Gulf-based NVOCC via Port of Houston'",
+    "url": "https://shypwell.com/vietnam-to-usa/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Ocean FCL/LCL from Ho Chi Minh (Cat Lai), Haiphong and Cai Mep to USA plus air; import and export both directions, US customs; Gulf-based NVOCC via Port of Houston'"
+ },
+ "nohhi.co.jp": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Subsidiary NOHHI (Vietnam) Logistics in HCMC and Hanoi: sea/air forwarding, customs, Vietnam-Cambodia/Laos cross-border; group network Japan-Vietnam'",
+    "url": "https://www.nohhi.co.jp/company/oversea/pdf/vietnam.pdf",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Subsidiary NOHHI (Vietnam) Logistics in HCMC and Hanoi: sea/air forwarding, customs, Vietnam-Cambodia/Laos cross-border; group network Japan-Vietnam'"
+ },
+ "yalegls.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'YALE GLS VIETNAM (Hanoi): air/sea import and export customs clearance, C/O Form AK/VK, trucking for Samsung/LG vendors'",
+    "url": "http://yalegls.com/html/network/vietnam.php",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'YALE GLS VIETNAM (Hanoi): air/sea import and export customs clearance, C/O Form AK/VK, trucking for Samsung/LG vendors'"
+ },
+ "movingsolutionsinternational.com.au": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Dedicated Australia-Vietnam trade route page: HCMC/Cai Mep/Haiphong to Australian east coast, AANZFTA/CPTPP/RCEP'",
+    "url": "https://movingsolutionsinternational.com.au/trade-routes/vietnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Dedicated Australia-Vietnam trade route page: HCMC/Cai Mep/Haiphong to Australian east coast, AANZFTA/CPTPP/RCEP'"
+ }
+}
