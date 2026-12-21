@@ -206,29 +206,6 @@
   "sources_agree": null,
   "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Ocean FCL/LCL from Ho Chi Minh (Cat Lai), Haiphong and Cai Mep to USA plus air; import and export both directions, US customs; Gulf-based NVOCC via Port of Houston'"
  },
- "nohhi.co.jp": {
-  "direction": "both",
-  "modes": [
-   "sea",
-   "air"
-  ],
-  "vn_gateways": [],
-  "counterpart_gateways": [],
-  "commodities": [],
-  "frequency_hint": null,
-  "has_vietnam_office": true,
-  "vietnam_partners": [],
-  "evidence": [
-   {
-    "claim": "Website: 'Subsidiary NOHHI (Vietnam) Logistics in HCMC and Hanoi: sea/air forwarding, customs, Vietnam-Cambodia/Laos cross-border; group network Japan-Vietnam'",
-    "url": "https://www.nohhi.co.jp/company/oversea/pdf/vietnam.pdf",
-    "source": "company_site"
-   }
-  ],
-  "confidence": "medium",
-  "sources_agree": null,
-  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Subsidiary NOHHI (Vietnam) Logistics in HCMC and Hanoi: sea/air forwarding, customs, Vietnam-Cambodia/Laos cross-border; group network Japan-Vietnam'"
- },
  "yalegls.com": {
   "direction": "both",
   "modes": [
