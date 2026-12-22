@@ -1,0 +1,140 @@
+{
+ "jwfconsol.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'LCL consolidator: weekly Malaysia-to-world LCL from Port Klang with Vietnam (Ho Chi Minh/Haiphong/Danang) among listed destination ports; also inbound World-to-Malaysia LCL'",
+    "url": "https://www.jwfconsol.com/LCL%20Consolidation/index.html",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'LCL consolidator: weekly Malaysia-to-world LCL from Port Klang with Vietnam (Ho Chi Minh/Haiphong/Danang) among listed destination ports; also inbound World-to-Malaysia LCL'"
+ },
+ "marutiglobal.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Regular buyer consolidation by sea and air from China, Germany, Hong Kong, Vietnam, Bangladesh to Chennai and Bangalore'",
+    "url": "https://marutiglobal.com/sea-freight/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Regular buyer consolidation by sea and air from China, Germany, Hong Kong, Vietnam, Bangladesh to Chennai and Bangalore'"
+ },
+ "seaaircargosystems.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Licensed CHA; dedicated Vietnam-to-India import page: books FCL/LCL Ho Chi Minh to JNPT/Chennai and air to Bengaluru, Form D/AIFTA origin checks, delivery to ICD Whitefield'",
+    "url": "https://www.seaaircargosystems.com/import-from-vietnam-india.html",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Licensed CHA; dedicated Vietnam-to-India import page: books FCL/LCL Ho Chi Minh to JNPT/Chennai and air to Bengaluru, Form D/AIFTA origin checks, delivery to ICD Whitefield'"
+ },
+ "diamond-up.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'NVOCC/GLA member (Shenzhen); publishes Vietnam-to-Toronto ocean lane page: FCL/LCL from Hai Phong, Cai Mep, Cat Lai via Vancouver/Montreal + rail'",
+    "url": "https://diamond-up.com/en/lane-vietnam-toronto/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'NVOCC/GLA member (Shenzhen); publishes Vietnam-to-Toronto ocean lane page: FCL/LCL from Hai Phong, Cai Mep, Cat Lai via Vancouver/Montreal + rail'"
+ },
+ "zenlarlogistics.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Weekly direct LCL groupage Rotterdam -> Ho Chi Minh City, ~40 days; own customs warehouse (type A) Hellevoetsluis'",
+    "url": "https://zenlarlogistics.com/nl/zeevracht/lcl-calculator/rotterdam-ho-chi-minhstad/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Weekly direct LCL groupage Rotterdam -> Ho Chi Minh City, ~40 days; own customs warehouse (type A) Hellevoetsluis'"
+ },
+ "hornerd.ie": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Family-run sea freight specialist; operates LCL and FCL sea-freight services to and from Vietnam (listed under Far-East)'",
+    "url": "https://www.hornerd.ie/our-global-reach",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Family-run sea freight specialist; operates LCL and FCL sea-freight services to and from Vietnam (listed under Far-East)'"
+ }
+}

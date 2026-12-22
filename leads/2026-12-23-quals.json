@@ -1,0 +1,78 @@
+{
+ "jwfconsol.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'LCL consolidator: weekly Malaysia-to-world LCL from Port Klang with Vietnam (Ho Chi Minh/Haiphong/Danang) among listed destination ports; also inbound World-to-Malaysia LCL'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-23: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "marutiglobal.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Regular buyer consolidation by sea and air from China, Germany, Hong Kong, Vietnam, Bangladesh to Chennai and Bangalore'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-23: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "seaaircargosystems.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy cao). Bằng chứng: Website: 'Licensed CHA; dedicated Vietnam-to-India import page: books FCL/LCL Ho Chi Minh to JNPT/Chennai and air to Bengaluru, Form D/AIFTA origin checks, delivery to ICD Whitefield'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-23: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "diamond-up.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'NVOCC/GLA member (Shenzhen); publishes Vietnam-to-Toronto ocean lane page: FCL/LCL from Hai Phong, Cai Mep, Cat Lai via Vancouver/Montreal + rail'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-23: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "zenlarlogistics.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Weekly direct LCL groupage Rotterdam -> Ho Chi Minh City, ~40 days; own customs warehouse (type A) Hellevoetsluis'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-23: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "hornerd.ie": {
+  "score": 60,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Family-run sea freight specialist; operates LCL and FCL sea-freight services to and from Vietnam (listed under Far-East)'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-23: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}
