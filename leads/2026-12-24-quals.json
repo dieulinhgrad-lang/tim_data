@@ -1,0 +1,116 @@
+{
+ "wmgroup.com.hk": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Weekly sailings Nansha (China) -> Haiphong with customs clearance; also HKG-Nansha-Qinzhou-Haiphong service'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-24: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "360fs.com.sg": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Published LCL rate sheet: FOB New York/Los Angeles direct to Ho Chi Minh Cat Lai and Haiphong; Vietnam listed in cross-straits solutions'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-24: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "pcl-logistics.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Dedicated Cambodia-Vietnam cross-border service: customs formalities at both borders, transshipment, inland trucking'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-24: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "clncambodia.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Cross-border trucking from Phnom Penh to Vietnam border provinces (Svay Rieng, Takeo, Kampot etc.); FCL/LCL via Sihanoukville'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-24: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "eastern-oriental.net": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Singapore-HQ forwarder network; contact page lists own office Eastern Oriental Logistics Vietnam JSC, 215 Nguyen Van Thu, Ho Chi Minh City'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-24: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "dstrading.la": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Cross-border trucking Laos <-> Vietnam (from 590 USD) plus Thailand/China/Cambodia; partners in Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-24: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "thaireefer.co.th": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Thailand-Vietnam cross-border reefer trucking Rayong -> Savannakhet -> Lao Bao -> Hanoi/Haiphong (4 days)'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-24: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "ewt-logistics.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Licensed cross-border/in-transit carrier; routes Line2 Thailand-Cambodia-Vietnam and Line3 Thailand-Laos-Vietnam-China'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-24: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "kingonward.com": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Taiwan forwarder with own Vietnam companies in Ho Chi Minh City and Hanoi on its route/contact page'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-24: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}

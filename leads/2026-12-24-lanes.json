@@ -1,0 +1,209 @@
+{
+ "wmgroup.com.hk": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Weekly sailings Nansha (China) -> Haiphong with customs clearance; also HKG-Nansha-Qinzhou-Haiphong service'",
+    "url": "https://wmgroup.com.hk/wml/nansha-vietnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Weekly sailings Nansha (China) -> Haiphong with customs clearance; also HKG-Nansha-Qinzhou-Haiphong service'"
+ },
+ "360fs.com.sg": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Published LCL rate sheet: FOB New York/Los Angeles direct to Ho Chi Minh Cat Lai and Haiphong; Vietnam listed in cross-straits solutions'",
+    "url": "https://www.360fs.com.sg/_files/ugd/81f786_7929553cbf8d4b3397ae0d762086925b.pdf",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Published LCL rate sheet: FOB New York/Los Angeles direct to Ho Chi Minh Cat Lai and Haiphong; Vietnam listed in cross-straits solutions'"
+ },
+ "pcl-logistics.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Dedicated Cambodia-Vietnam cross-border service: customs formalities at both borders, transshipment, inland trucking'",
+    "url": "https://pcl-logistics.com/projects/cross-border-service/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Dedicated Cambodia-Vietnam cross-border service: customs formalities at both borders, transshipment, inland trucking'"
+ },
+ "clncambodia.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Cross-border trucking from Phnom Penh to Vietnam border provinces (Svay Rieng, Takeo, Kampot etc.); FCL/LCL via Sihanoukville'",
+    "url": "https://clncambodia.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Cross-border trucking from Phnom Penh to Vietnam border provinces (Svay Rieng, Takeo, Kampot etc.); FCL/LCL via Sihanoukville'"
+ },
+ "eastern-oriental.net": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Singapore-HQ forwarder network; contact page lists own office Eastern Oriental Logistics Vietnam JSC, 215 Nguyen Van Thu, Ho Chi Minh City'",
+    "url": "https://eastern-oriental.net/public/contact",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Singapore-HQ forwarder network; contact page lists own office Eastern Oriental Logistics Vietnam JSC, 215 Nguyen Van Thu, Ho Chi Minh City'"
+ },
+ "dstrading.la": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Cross-border trucking Laos <-> Vietnam (from 590 USD) plus Thailand/China/Cambodia; partners in Vietnam'",
+    "url": "https://dstrading.la/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Cross-border trucking Laos <-> Vietnam (from 590 USD) plus Thailand/China/Cambodia; partners in Vietnam'"
+ },
+ "thaireefer.co.th": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Thailand-Vietnam cross-border reefer trucking Rayong -> Savannakhet -> Lao Bao -> Hanoi/Haiphong (4 days)'",
+    "url": "https://thaireefer.co.th/thailand-vietnam-cross-border-reefer-trucking/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: 'Thailand-Vietnam cross-border reefer trucking Rayong -> Savannakhet -> Lao Bao -> Hanoi/Haiphong (4 days)'"
+ },
+ "ewt-logistics.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Licensed cross-border/in-transit carrier; routes Line2 Thailand-Cambodia-Vietnam and Line3 Thailand-Laos-Vietnam-China'",
+    "url": "https://www.ewt-logistics.com/service/cross-border",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Licensed cross-border/in-transit carrier; routes Line2 Thailand-Cambodia-Vietnam and Line3 Thailand-Laos-Vietnam-China'"
+ },
+ "kingonward.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Taiwan forwarder with own Vietnam companies in Ho Chi Minh City and Hanoi on its route/contact page'",
+    "url": "https://www.kingonward.com/routecontact/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Taiwan forwarder with own Vietnam companies in Ho Chi Minh City and Hanoi on its route/contact page'"
+ }
+}
