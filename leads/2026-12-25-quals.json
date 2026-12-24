@@ -1,0 +1,26 @@
+{
+ "primelogisticshn.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Agents at origins section lists Asia: China, South Korea, Japan, India, Vietnam, Taiwan with weekly sailings from major Southeast Asian ports into Puerto Cortes; in-house customs'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-25: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "ecommex.com.mx": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'FAQ: imports from Asia (China, Vietnam, India, Korea) to Mexico, FCL/LCL with consolidation in Asian ports, customs via Manzanillo; 3PL/CEDIS Guadalajara'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-25: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}

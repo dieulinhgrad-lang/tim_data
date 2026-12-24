@@ -1,0 +1,48 @@
+{
+ "primelogisticshn.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Agents at origins section lists Asia: China, South Korea, Japan, India, Vietnam, Taiwan with weekly sailings from major Southeast Asian ports into Puerto Cortes; in-house customs'",
+    "url": "https://primelogisticshn.com/en/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Agents at origins section lists Asia: China, South Korea, Japan, India, Vietnam, Taiwan with weekly sailings from major Southeast Asian ports into Puerto Cortes; in-house customs'"
+ },
+ "ecommex.com.mx": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'FAQ: imports from Asia (China, Vietnam, India, Korea) to Mexico, FCL/LCL with consolidation in Asian ports, customs via Manzanillo; 3PL/CEDIS Guadalajara'",
+    "url": "https://ecommex.com.mx/es/servicios/importacion",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'FAQ: imports from Asia (China, Vietnam, India, Korea) to Mexico, FCL/LCL with consolidation in Asian ports, customs via Manzanillo; 3PL/CEDIS Guadalajara'"
+ }
+}
