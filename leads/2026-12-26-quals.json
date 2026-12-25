@@ -1,0 +1,124 @@
+{
+ "agunsa.com.pe": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'LCL import tariff to Callao: POL Ho-Chi-Minh USD 114 W/M via Busan, weekly, TT 52 days'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-26: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "allcargoif.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'LCL import tariff valid to 31-12-2026: Vietnam Haiphong USD 295 / Ho-Chi-Minh USD 290 via Busan, weekly'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-26: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "psg-peru.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'LCL tariff POD Callao/Chancay valid 01/10-31/12/2026 incl. Vietnam HPH and SGN, TT 50 days'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-26: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "capicargo.com.pe": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'LCL import tariff Asia-Callao: Vietnam Haiphong / Hochiminh USD 95 W/M'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-26: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "angloper.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'LCL tariff Asia: Vietnam Haiphong USD 90 / Hochiminh USD 85 via Busan, TT 39 days, weekly'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-26: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "logisticpremium.com": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'LCL import tariff to Callao 2024 incl. Vietnam Ho-Chi-Minh USD 125 (2024 sheet)'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2026-12-26: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "ficargo.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy thấp). Bằng chứng: Website: 'Ficargo LCL export tariff 01-31.12.2026: Viet Nam Haiphong USD 65 / Ho Chi Minh USD 70, weekly, TT 38 days'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-26: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "interglobalpty.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Agent network in 24+ countries; Asia & Middle East list includes Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-26: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "paul-trans.ro": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'LCL import to Constanta from ports incl. Vietnam: Ho Chi Minh, Haiphong, Hanoi (via Haiphong)'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-26: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "ceekayline.com": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Network lists Vietnam office Young-Ko Co Ltd HCMC; ports Cat Lai, Cai Mep, Lach Huyen-Hai Phong'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-26: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}
