@@ -1,0 +1,140 @@
+{
+ "eximcargo.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Latin America boutique network with offices in Uruguay, Argentina, Paraguay, Bolivia, Chile, USA and own Vietnam office in Ho Chi Minh City (Binh Thanh)'",
+    "url": "https://www.eximcargo.com/locations/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Latin America boutique network with offices in Uruguay, Argentina, Paraguay, Bolivia, Chile, USA and own Vietnam office in Ho Chi Minh City (Binh Thanh)'"
+ },
+ "nextstopgroup.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Guide to importing furniture from Asia incl. cost example Vietnam to Buenaventura FCL 40HC with origin charges Vietnam'",
+    "url": "https://nextstopgroup.com/blog/importar-muebles-y-madera-desde-asia-a-colombia-proceso-aranceles-y-logistica",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Guide to importing furniture from Asia incl. cost example Vietnam to Buenaventura FCL 40HC with origin charges Vietnam'"
+ },
+ "aficlogistics.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Singapore HQ, own offices in West Africa (Ivory Coast, Ghana, Nigeria, Togo) and AFIC Logistics Vietnam Co Ltd in Ho Chi Minh City; Africa-Asia freight'",
+    "url": "https://www.aficlogistics.com/contact",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Singapore HQ, own offices in West Africa (Ivory Coast, Ghana, Nigeria, Togo) and AFIC Logistics Vietnam Co Ltd in Ho Chi Minh City; Africa-Asia freight'"
+ },
+ "cainca.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Full-service forwarder in Dominican Republic; worldwide agents list in Far East includes Vietnam'",
+    "url": "https://www.cainca.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Full-service forwarder in Dominican Republic; worldwide agents list in Far East includes Vietnam'"
+ },
+ "ace-company.org": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'International container sea freight from China and Southeast Asia (Thailand, Malaysia, Vietnam, Singapore); FCL/LCL, customs clearance'",
+    "url": "http://ace-company.org/index.php/cs/dopravni-sluzby/namorni-preprava",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'International container sea freight from China and Southeast Asia (Thailand, Malaysia, Vietnam, Singapore); FCL/LCL, customs clearance'"
+ },
+ "mumnet.bg": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Bulgarian arm of M&M Militzer & Munch group; locations page lists group office M&M Militzer & Muench Vietnam Co., Ltd. in Ho Chi Minh City'",
+    "url": "https://www.mumnet.bg/lokacii",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Bulgarian arm of M&M Militzer & Munch group; locations page lists group office M&M Militzer & Muench Vietnam Co., Ltd. in Ho Chi Minh City'"
+ }
+}

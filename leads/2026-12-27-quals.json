@@ -1,0 +1,80 @@
+{
+ "eximcargo.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Latin America boutique network with offices in Uruguay, Argentina, Paraguay, Bolivia, Chile, USA and own Vietnam office in Ho Chi Minh City (Binh Thanh)'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-27: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "nextstopgroup.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Guide to importing furniture from Asia incl. cost example Vietnam to Buenaventura FCL 40HC with origin charges Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-27: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "aficlogistics.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Singapore HQ, own offices in West Africa (Ivory Coast, Ghana, Nigeria, Togo) and AFIC Logistics Vietnam Co Ltd in Ho Chi Minh City; Africa-Asia freight'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-27: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "cainca.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Full-service forwarder in Dominican Republic; worldwide agents list in Far East includes Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-27: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "ace-company.org": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'International container sea freight from China and Southeast Asia (Thailand, Malaysia, Vietnam, Singapore); FCL/LCL, customs clearance'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-27: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "mumnet.bg": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Bulgarian arm of M&M Militzer & Munch group; locations page lists group office M&M Militzer & Muench Vietnam Co., Ltd. in Ho Chi Minh City'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-27: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}
