@@ -1,0 +1,54 @@
+{
+ "ctc.co.cr": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Own operations in Costa Rica, United States, Panama, Mexico, China, Italy and Vietnam; FIATA and ACACIA member'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-28: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "caplines.ma": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Groupage import departures to Casablanca list Vietnam among Asian origins'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-28: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "globkurier.pl": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Dedicated page for sea freight to and from Vietnam (import from Vietnam and export Poland to Vietnam), FCL 20/40/40HC, B2B'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-28: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "formag.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Group of 17 forwarding companies (Eastern Europe, Caucasus, Central Asia); contact list includes Formag Vietnam office in Hanoi'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-28: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}

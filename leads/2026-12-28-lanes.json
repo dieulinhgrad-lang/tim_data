@@ -1,0 +1,94 @@
+{
+ "ctc.co.cr": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Own operations in Costa Rica, United States, Panama, Mexico, China, Italy and Vietnam; FIATA and ACACIA member'",
+    "url": "https://ctc.co.cr/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Own operations in Costa Rica, United States, Panama, Mexico, China, Italy and Vietnam; FIATA and ACACIA member'"
+ },
+ "caplines.ma": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Groupage import departures to Casablanca list Vietnam among Asian origins'",
+    "url": "https://caplines.ma/prochain-depart-depuis-la-chine",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Groupage import departures to Casablanca list Vietnam among Asian origins'"
+ },
+ "globkurier.pl": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Dedicated page for sea freight to and from Vietnam (import from Vietnam and export Poland to Vietnam), FCL 20/40/40HC, B2B'",
+    "url": "https://www.globkurier.pl/oferta/transport-morski-do-wietnamu",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Dedicated page for sea freight to and from Vietnam (import from Vietnam and export Poland to Vietnam), FCL 20/40/40HC, B2B'"
+ },
+ "formag.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Group of 17 forwarding companies (Eastern Europe, Caucasus, Central Asia); contact list includes Formag Vietnam office in Hanoi'",
+    "url": "https://tlp.formag.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Group of 17 forwarding companies (Eastern Europe, Caucasus, Central Asia); contact list includes Formag Vietnam office in Hanoi'"
+ }
+}
