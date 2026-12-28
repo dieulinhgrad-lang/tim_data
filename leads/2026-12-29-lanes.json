@@ -1,0 +1,255 @@
+{
+ "csecargo.it": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea/air import from Far East and ASEAN with weekly consolidations; foreign offices/agents listed include Hanoi and Ho Chi Minh'",
+    "url": "https://csecargo.it/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Sea/air import from Far East and ASEAN with weekly consolidations; foreign offices/agents listed include Hanoi and Ho Chi Minh'"
+ },
+ "seapol.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'NVOCC focused on FCL; main ports of call include Vietnam (Hem & Haiphong)'",
+    "url": "https://seapol.com/container/services/nvocc",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'NVOCC focused on FCL; main ports of call include Vietnam (Hem & Haiphong)'"
+ },
+ "unilloyd.co": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea freight NVOCC (LCL/FCL); served ports list includes Ho Chi Minh City'",
+    "url": "http://unilloyd.co/sea-freight-forwarding-services.html",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Sea freight NVOCC (LCL/FCL); served ports list includes Ho Chi Minh City'"
+ },
+ "ksixcargointernational.co": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Locations served include Vietnam (Ho Chi Minh City, Hanoi, Da Nang): CHA, import clearance, export freight, door-to-door'",
+    "url": "https://ksixcargointernational.co/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Locations served include Vietnam (Ho Chi Minh City, Hanoi, Da Nang): CHA, import clearance, export freight, door-to-door'"
+ },
+ "newmarine-intl.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Asia transit and import sea freight LCL/FCL; office list includes Vietnam Branch Office in HCMC (District 1)'",
+    "url": "https://www.newmarine-intl.com/en/service.html",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Asia transit and import sea freight LCL/FCL; office list includes Vietnam Branch Office in HCMC (District 1)'"
+ },
+ "i-sjc.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: '越南海運、空運出口: sea/air export to Vietnam incl. FCL/LCL duty-paid clearance, delivery to Haiphong, HCMC, central VN'",
+    "url": "http://i-sjc.com/modules/tadnews/index.php?g2p=9",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: '越南海運、空運出口: sea/air export to Vietnam incl. FCL/LCL duty-paid clearance, delivery to Haiphong, HCMC, central VN'"
+ },
+ "oecjp.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'OEC Group NVOCC; own Asia network branches include Vietnam: Ho Chi Minh'",
+    "url": "https://www.oecjp.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'OEC Group NVOCC; own Asia network branches include Vietnam: Ho Chi Minh'"
+ },
+ "rinko.co.jp": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Ocean international transport (RINKO B/L); overseas agent bases include Vietnam: Ho Chi Minh, Haiphong'",
+    "url": "https://www.rinko.co.jp/business/logistics/forwarding/marine/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Bằng chứng: Website: 'Ocean international transport (RINKO B/L); overseas agent bases include Vietnam: Ho Chi Minh, Haiphong'"
+ },
+ "altron-phils.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'NVOCC, licensed broker, JCtrans member; overseas offices include Vietnam (75/4 Hoang Sa St, District 1, HCMC)'",
+    "url": "https://altron-phils.com/about-us/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'NVOCC, licensed broker, JCtrans member; overseas offices include Vietnam (75/4 Hoang Sa St, District 1, HCMC)'"
+ },
+ "jasaforwarder.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Door-to-door import forwarding into Indonesia; site title lists import from Vietnam among origin countries'",
+    "url": "https://jasaforwarder.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Door-to-door import forwarding into Indonesia; site title lists import from Vietnam among origin countries'"
+ },
+ "iss-globalforwarding.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Sea-land multimodal service into Gulf, particularly useful for shipments from China, Hong Kong, Vietnam and others'",
+    "url": "https://iss-globalforwarding.com/services/ocean-freight/sea-land/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'Sea-land multimodal service into Gulf, particularly useful for shipments from China, Hong Kong, Vietnam and others'"
+ }
+}
