@@ -1,0 +1,370 @@
+{
+ "excellogistics.com.au": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Excel has experience shipping cargo to and from: ... Ho Chi Minh City'",
+    "url": "https://excellogistics.com.au/services/sea-freight/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Excel has experience shipping cargo to and from: ... Ho Chi Minh City'"
+ },
+ "gns.su": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'опыт организации контейнерных морских перевозок между Россией и ... Вьетнамом'",
+    "url": "https://gns.su/morskie-perevozki/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'опыт организации контейнерных морских перевозок между Россией и ... Вьетнамом'"
+ },
+ "szinternationallogistics.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: '深圳到越南物流专线 ... 胡志明港、海防港'",
+    "url": "https://www.szinternationallogistics.com/zh/services/asia-logistics",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: '深圳到越南物流专线 ... 胡志明港、海防港'"
+ },
+ "daesinglobal.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: '베트남, 말레이시아, 호주 등 해외 지사'",
+    "url": "https://www.daesinglobal.com/%ED%9A%8C%EC%82%AC%EC%86%8C%EA%B0%9C",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: '베트남, 말레이시아, 호주 등 해외 지사'"
+ },
+ "gplogix.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: '베트남 사후 통관 ... 지원 (Vietnam post-clearance support; direction unclear)'",
+    "url": "https://www.gplogix.com/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy thấp). Bằng chứng: Website: '베트남 사후 통관 ... 지원 (Vietnam post-clearance support; direction unclear)'"
+ },
+ "translogltd.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Bangladesh to the Southeast Asia (Ho Chi Minh, ... Haiphong...)'",
+    "url": "https://translogltd.com/?page_id=3840",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'Bangladesh to the Southeast Asia (Ho Chi Minh, ... Haiphong...)'"
+ },
+ "sh-gyl.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: '中国全境-东兴仓/凭祥仓 ... 越南北宁/河内/胡志明 ... 边境双向直营接驳'",
+    "url": "http://www.sh-gyl.com/gjhydl.html",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: '中国全境-东兴仓/凭祥仓 ... 越南北宁/河内/胡志明 ... 边境双向直营接驳'"
+ },
+ "perfect-scm.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: '中国-越南纺织品原料与成品双向物流 ... 中越两地公司'",
+    "url": "https://www.perfect-scm.com/zhongyue/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: '中国-越南纺织品原料与成品双向物流 ... 中越两地公司'"
+ },
+ "pacificstar.co.th": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Thailand-Vietnam lane: FCL and LCL ocean freight in both directions'",
+    "url": "https://pacificstar.co.th/lanes/vietnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy cao). Bằng chứng: Website: 'Thailand-Vietnam lane: FCL and LCL ocean freight in both directions'"
+ },
+ "seafly-services.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'cross border shipments with Myanmar, Laos, Vietnam, Cambodia'",
+    "url": "https://www.seafly-services.com",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'cross border shipments with Myanmar, Laos, Vietnam, Cambodia'"
+ },
+ "aspressthai.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Cross border: Singapore - Malaysia - Thailand - Myanmar - Laos - Cambodia - Vietnam'",
+    "url": "https://www.aspressthai.com/service/land-freight/cross-border",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Cross border: Singapore - Malaysia - Thailand - Myanmar - Laos - Cambodia - Vietnam'"
+ },
+ "unitradeshipping.co.th": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'cross border transport service in GMS ... Vietnam'",
+    "url": "https://www.unitradeshipping.co.th/freight-forwarding/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'cross border transport service in GMS ... Vietnam'"
+ },
+ "panasialine.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Lists Vietnam agent Viconship (Haiphong/Hanoi/HCMC) in own network page'",
+    "url": "http://panasialine.com/contact.php/1000",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Lists Vietnam agent Viconship (Haiphong/Hanoi/HCMC) in own network page'"
+ },
+ "centralstation.co.za": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Far East trade lane into South Africa: Japan, South Korea, Taiwan, Vietnam, Thailand and Malaysia'",
+    "url": "https://centralstation.co.za/services/sea-freight/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Far East trade lane into South Africa: Japan, South Korea, Taiwan, Vietnam, Thailand and Malaysia'"
+ },
+ "mpfreight.tw": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: '越南專線: 如何從臺灣寄送到越南 - 國際海運/空運, 進口報關, 門到門運輸'",
+    "url": "https://www.mpfreight.tw/shipping/taiwan-to-vietnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: '越南專線: 如何從臺灣寄送到越南 - 國際海運/空運, 進口報關, 門到門運輸'"
+ },
+ "gdexpress.com": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Cross border land freight to and from Malaysia, Singapore, Thailand, Laos, Vietnam, and even China'",
+    "url": "https://gdexpress.com/our-business/delivery/freight/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Cross border land freight to and from Malaysia, Singapore, Thailand, Laos, Vietnam, and even China'"
+ }
+}
