@@ -1,0 +1,94 @@
+{
+ "nusalogistic.com": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Pengiriman barang dari Singapore, Thailand dan Vietnam ke Indonesia'",
+    "url": "https://nusalogistic.com/pengiriman-barang-dari-singapore-thailand-dan-vietnam/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Pengiriman barang dari Singapore, Thailand dan Vietnam ke Indonesia'"
+ },
+ "asian.com.kz": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Доставка с ... Вьетнам (Хошимин, Хайфон и Дананг) ... в Алматы Казахстан; представительства: Вьетнам (порт Даннанг)'",
+    "url": "https://www.asian.com.kz/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Доставка с ... Вьетнам (Хошимин, Хайфон и Дананг) ... в Алматы Казахстан; представительства: Вьетнам (порт Даннанг)'"
+ },
+ "interrail.ru": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Container transportation from Southeast Asia to Central Asia; base ports of shipment of goods from China, South Korea, Vietnam'",
+    "url": "https://www.interrail.ru/en/Multimodal/FarEastCentralAsia",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Container transportation from Southeast Asia to Central Asia; base ports of shipment of goods from China, South Korea, Vietnam'"
+ },
+ "allcom.gdynia.pl": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Transport kontenerowy morski z Polski do Wietnamu; wysyłka towarów z Wietnamu do Polski'",
+    "url": "https://allcom.gdynia.pl/spedycja/morska/transport-kontenerowy-morski-z-polski-do-wietnamu/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Transport kontenerowy morski z Polski do Wietnamu; wysyłka towarów z Wietnamu do Polski'"
+ }
+}

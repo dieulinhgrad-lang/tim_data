@@ -1,0 +1,52 @@
+{
+ "nusalogistic.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Pengiriman barang dari Singapore, Thailand dan Vietnam ke Indonesia'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-31: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "asian.com.kz": {
+  "score": 50,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Доставка с ... Вьетнам (Хошимин, Хайфон и Дананг) ... в Алматы Казахстан; представительства: Вьетнам (порт Даннанг)'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2026-12-31: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "interrail.ru": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Container transportation from Southeast Asia to Central Asia; base ports of shipment of goods from China, South Korea, Vietnam'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-31: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "allcom.gdynia.pl": {
+  "score": 70,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'Transport kontenerowy morski z Polski do Wietnamu; wysyłka towarów z Wietnamu do Polski'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2026-12-31: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}
