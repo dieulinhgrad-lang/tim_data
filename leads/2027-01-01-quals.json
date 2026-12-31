@@ -1,0 +1,98 @@
+{
+ "sfuq.com": {
+  "score": 40,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: '越南专线 ... 在越南北部河内市，南部胡志明市设立大型分拨中心'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2027-01-01: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "yusupply.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: '越南专线物流：空运/海运/陆运三通道DDP双清包税到门'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2027-01-01: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "atls.co.th": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'ขนส่งข้ามแดนด้วยรถบรรทุก... เวียดนาม; ส่งออกไปเวียดนาม'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2027-01-01: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "gslogistics.co.kr": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: '베트남 ... 하노이/호치민 익일 배송'",
+  "recommended_services": [],
+  "outreach_angle": "Ships to VN: offer VN destination clearance & delivery",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2027-01-01: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "star-express.co.jp": {
+  "score": 60,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'ベトナム、ホーチミンで信頼出来るのローカルフォワーダー様と弊社との業務委託契約を結ぶ事により日本とベトナム間の輸出入通関手続・物流手配が迅速に行える'",
+  "recommended_services": [],
+  "outreach_angle": "VN lane both ways: offer VN partner services",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2027-01-01: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "emons.de": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Emons Vietnam Co., Ltd. – Ho Chi Minh City (own location in Vietnam network)'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2027-01-01: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "unilog.eu": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Firmy sprowadzające towary z Azji (Chiny, Wietnam, Indie)'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2027-01-01: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}

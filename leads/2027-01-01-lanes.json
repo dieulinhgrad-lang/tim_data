@@ -1,0 +1,163 @@
+{
+ "sfuq.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: '越南专线 ... 在越南北部河内市，南部胡志明市设立大型分拨中心'",
+    "url": "http://www.sfuq.com/yewufanwei/11.html",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: '越南专线 ... 在越南北部河内市，南部胡志明市设立大型分拨中心'"
+ },
+ "yusupply.com": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: '越南专线物流：空运/海运/陆运三通道DDP双清包税到门'",
+    "url": "https://yusupply.com/yuenanzhuanxian/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "high",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy cao). Bằng chứng: Website: '越南专线物流：空运/海运/陆运三通道DDP双清包税到门'"
+ },
+ "atls.co.th": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'ขนส่งข้ามแดนด้วยรถบรรทุก... เวียดนาม; ส่งออกไปเวียดนาม'",
+    "url": "https://www.atls.co.th/th/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: 'ขนส่งข้ามแดนด้วยรถบรรทุก... เวียดนาม; ส่งออกไปเวียดนาม'"
+ },
+ "gslogistics.co.kr": {
+  "direction": "import_to_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: '베트남 ... 하노이/호치민 익일 배송'",
+    "url": "http://gslogistics.co.kr/content/SoutheastAsiaDelivery1.php",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Nhập vào VN (tin cậy trung bình). Bằng chứng: Website: '베트남 ... 하노이/호치민 익일 배송'"
+ },
+ "star-express.co.jp": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'ベトナム、ホーチミンで信頼出来るのローカルフォワーダー様と弊社との業務委託契約を結ぶ事により日本とベトナム間の輸出入通関手続・物流手配が迅速に行える'",
+    "url": "https://www.star-express.co.jp/sale/%e6%97%a5%e6%9c%ac%e3%81%8b%e3%82%89%e3%83%99%e3%83%88%e3%83%8a%e3%83%a0%e5%90%91%e3%81%91%e3%81%ae%e8%b2%a8%e7%89%a9%e3%81%ae%e4%ba%8b%e3%81%aa%e3%82%89%e3%81%8a%e4%bb%bb%e3%81%9b%e4%b8%8b%e3%81%95/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy trung bình). Bằng chứng: Website: 'ベトナム、ホーチミンで信頼出来るのローカルフォワーダー様と弊社との業務委託契約を結ぶ事により日本とベトナム間の輸出入通関手続・物流手配が迅速に行える'"
+ },
+ "emons.de": {
+  "direction": "both",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": true,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Emons Vietnam Co., Ltd. – Ho Chi Minh City (own location in Vietnam network)'",
+    "url": "https://www.emons.de/en/standorte",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "low",
+  "sources_agree": null,
+  "summary_vi": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Emons Vietnam Co., Ltd. – Ho Chi Minh City (own location in Vietnam network)'"
+ },
+ "unilog.eu": {
+  "direction": "export_from_vn",
+  "modes": [
+   "sea",
+   "air"
+  ],
+  "vn_gateways": [],
+  "counterpart_gateways": [],
+  "commodities": [],
+  "frequency_hint": null,
+  "has_vietnam_office": false,
+  "vietnam_partners": [],
+  "evidence": [
+   {
+    "claim": "Website: 'Firmy sprowadzające towary z Azji (Chiny, Wietnam, Indie)'",
+    "url": "https://unilog.eu/usluga/spedycja-morska/",
+    "source": "company_site"
+   }
+  ],
+  "confidence": "medium",
+  "sources_agree": null,
+  "summary_vi": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Firmy sprowadzające towary z Azji (Chiny, Wietnam, Indie)'"
+ }
+}
