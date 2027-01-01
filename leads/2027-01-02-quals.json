@@ -1,0 +1,136 @@
+{
+ "nvgcorp.com": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Importación hacia Zona Libre de Colón: Vietnam 35 días'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2027-01-02: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "headwin.com": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: '达升物流越南有限公司 越南胡志明市春和坊武氏六路151号10楼'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2027-01-02: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "eastrongintl.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'Vietnam - Hochiminh / Vietnam - Hanoi offices listed on contact page'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2027-01-02: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "dtdcaustralia.com.au": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy thấp). Bằng chứng: Website: 'DTDC Australia ensures seamless imports from Vietnam to Australia'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2027-01-02: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "adcair.com": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy trung bình). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: '호치민(HOCHIMINH) office 84-28-3811-3176; 수출/수입 베트남 담당'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam"
+  ],
+  "reasons": [
+   "daily run 2027-01-02: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "tranzit3.ru": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Доставка из Хо Ши Мина, Ханоя, Хайфона. LCL + FCL'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2027-01-02: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "siniyshar.ru": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Выстраиваем поставки из Ханоя, Хошимина, Хайфона и производственных зон Вьетнама'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2027-01-02: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "sun-asia.ru": {
+  "score": 55,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Доставка грузов из Вьетнама в Россию осуществляется из крупнейших портов – Хошимин и Хайфон'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2027-01-02: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "intimelogistics.ru": {
+  "score": 65,
+  "tier": "B",
+  "is_forwarder": true,
+  "vietnam_fit": "Xuất từ VN (tin cậy trung bình). Bằng chứng: Website: 'Организуем доставку грузов из Вьетнама в Россию для юридических лиц'",
+  "recommended_services": [],
+  "outreach_angle": "Ships ex-VN: offer VN origin pickup, consolidation & export customs",
+  "red_flags": [],
+  "reasons": [
+   "daily run 2027-01-02: rubric scoring by Claude Code (mode B)"
+  ]
+ },
+ "wpchkg.com": {
+  "score": 45,
+  "tier": "C",
+  "is_forwarder": true,
+  "vietnam_fit": "Cả nhập & xuất (tin cậy thấp). Đã có văn phòng/đối tác riêng tại VN. Bằng chứng: Website: 'WPC (VIETNAM) CO LTD Hochiminh City; WPC Vietnam Hai Phong branch'",
+  "recommended_services": [],
+  "outreach_angle": "Has own VN presence: offer overflow/backup trucking, customs & north/south coverage",
+  "red_flags": [
+   "Already has own office/subsidiary in Vietnam",
+   "No public email found"
+  ],
+  "reasons": [
+   "daily run 2027-01-02: rubric scoring by Claude Code (mode B)"
+  ]
+ }
+}
